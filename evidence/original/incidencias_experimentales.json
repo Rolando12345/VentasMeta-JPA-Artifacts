@@ -1,0 +1,32 @@
+[
+  {
+    "archivo": "benchmarks\\respaldo_reanudacion_20261125_112559\\registro_reanudacion.json",
+    "contenido": {
+      "fecha": "2026-11-25T11:27:05.199867-05:00",
+      "completadas": 42,
+      "pendientes": 678,
+      "siguiente": "T0_O2_S1_VU10_R03",
+      "reinicio_jvm": true
+    }
+  },
+  {
+    "archivo": "benchmarks\\respaldo_reanudacion_20261126_111022\\registro_reanudacion.json",
+    "contenido": {
+      "fecha": "2026-11-26T11:19:30.693853-05:00",
+      "completadas": 365,
+      "pendientes": 355,
+      "siguiente": "T2_O1_S2_VU1_R06",
+      "reinicio_jvm": true
+    }
+  },
+  {
+    "archivo": "benchmarks\\respaldo_reanudacion_20261126_195213\\registro_reanudacion.json",
+    "contenido": {
+      "fecha": "2026-11-26T20:05:53.663797-05:00",
+      "completadas": 479,
+      "pendientes": 241,
+      "siguiente": "T3_O2_S2_VU25_R10",
+      "reinicio_jvm": true
+    }
+  }
+]

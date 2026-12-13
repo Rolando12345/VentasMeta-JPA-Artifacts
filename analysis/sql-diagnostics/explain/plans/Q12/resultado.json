@@ -1,0 +1,11 @@
+{
+  "consulta": "Q12",
+  "sha256_sql": "78808aebc8939fe0ee5620443fdb4f354519535a054303add491fdd9da67c416",
+  "escenarios": "S3_C3_O2",
+  "apariciones": 1,
+  "accesos_tablas": 2,
+  "indices": "PRIMARY|intersect(FKb28d98ltkhb0f8g3qypy8q2tl,FK1cb1vvail0yoghbhoqeu7h6mx)",
+  "operadores_reales": 6,
+  "duracion_diagnostico_s": 0.306976,
+  "estado": "OK"
+}

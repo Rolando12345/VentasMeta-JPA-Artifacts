@@ -1,0 +1,11 @@
+{
+  "consulta": "Q06",
+  "sha256_sql": "cc88dc1563af8b18e416dbbd088ed1ff547c0527c1b2fabb13ea92ffb45e444f",
+  "escenarios": "S3_C1_O1",
+  "apariciones": 1,
+  "accesos_tablas": 1,
+  "indices": "FKo869wcli80plp3kkfemr1qto4",
+  "operadores_reales": 2,
+  "duracion_diagnostico_s": 0.279407,
+  "estado": "OK"
+}

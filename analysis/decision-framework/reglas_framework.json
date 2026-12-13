@@ -1,0 +1,65 @@
+{
+  "nombre": "Context-aware JPA optimization decision framework",
+  "naturaleza": "Retrospective empirical decision framework",
+  "reglas": [
+    {
+      "id": "R1",
+      "criterio": "Definir operacion, escala y concurrencia."
+    },
+    {
+      "id": "R2",
+      "criterio": "Evaluar P95, throughput, CPU promedio y RSS."
+    },
+    {
+      "id": "R3",
+      "criterio": "Clasificar el efecto P95 mediante umbrales retrospectivos de 5, 10 y 20 por ciento."
+    },
+    {
+      "id": "R4",
+      "criterio": "Identificar opciones no dominadas mediante Pareto estricto."
+    },
+    {
+      "id": "R5",
+      "criterio": "Evaluar intervalos bootstrap nominales disponibles de la campana original."
+    },
+    {
+      "id": "R6",
+      "criterio": "Examinar consistencia descriptiva entre escenarios correspondientes."
+    },
+    {
+      "id": "R7",
+      "criterio": "Emitir candidatos condicionados a prioridades y compromisos."
+    },
+    {
+      "id": "R8",
+      "criterio": "Exigir validacion local antes del despliegue."
+    }
+  ],
+  "umbrales_pct": [
+    5.0,
+    10.0,
+    20.0
+  ],
+  "ponderaciones_arbitrarias": false,
+  "seleccion_universal": false,
+  "validacion_externa": false,
+  "validacion_predictiva": false,
+  "validacion_logica_reglas": 12,
+  "limitaciones": [
+    "Framework derivado retrospectivamente.",
+    "Evaluacion interna con los mismos datos utilizados para formular las reglas.",
+    "Los 26 escenarios no son observaciones independientes para validar el framework.",
+    "Los umbrales no constituyen SLA universales.",
+    "Los intervalos originales son nominales y exploratorios.",
+    "La incertidumbre complementaria no se incorpora en esta implementacion.",
+    "La consistencia entre campanas no implica equivalencia experimental.",
+    "Pareto utiliza medias observadas.",
+    "CPU promedio no equivale a CPU por solicitud.",
+    "RSS no equivale a heap.",
+    "La regla de candidatura prioriza P95.",
+    "Las prioridades alternativas se presentan por separado, sin puntuacion agregada.",
+    "La no seleccion no implica inutilidad de una estrategia para otros objetivos.",
+    "No se extrapola a contextos no evaluados.",
+    "No se realizan nuevos experimentos."
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it using the following metadata."
+title: "VentasMeta JPA Replication Package"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Huayllani Chavez"
+    given-names: "Rolando"
+abstract: "Experimental datasets, statistical analysis scripts, methodological documentation, and supporting evidence for the empirical evaluation of JPA query optimization strategies in multi-tenant SaaS applications."
+keywords:
+  - Java Persistence API
+  - JPA
+  - multi-tenancy
+  - SaaS
+  - software performance
+  - query optimization
+  - scalability
+  - empirical software engineering
+  - computational reproducibility

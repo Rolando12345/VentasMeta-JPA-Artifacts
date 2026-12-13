@@ -1,0 +1,7 @@
+﻿operacion,metrica,ejecuciones,mediana_cambio_pct,media_cambio_pct,reducciones,incrementos,sin_cambio,cambio_absoluto_mayor_5_pct,cambio_absoluto_mayor_10_pct,cambio_absoluto_mayor_20_pct
+TODAS,p95_ms,160,-8.187233838500728,-13.087610689673207,143,17,0,125,70,48
+TODAS,throughput_req_s,160,1.639344262295098,2.943408876547169,10,133,17,37,10,0
+O1,p95_ms,80,-8.727172682151988,-13.864552607830053,68,12,0,64,41,32
+O1,throughput_req_s,80,0.799999999999997,2.3594485329493757,8,60,12,18,4,0
+O2,p95_ms,80,-7.84508972259993,-12.310668771516362,75,5,0,61,29,16
+O2,throughput_req_s,80,1.680672268907557,3.527369220144962,2,73,5,19,6,0

@@ -1,0 +1,51 @@
+{
+  "fecha_auditoria": "2026-11-27T14:20:31.149013",
+  "ejecuciones_esperadas": 720,
+  "filas_resumen": 720,
+  "ejecuciones_unicas": 720,
+  "estados": {
+    "COMPLETADA": 720
+  },
+  "combinaciones_observadas": 72,
+  "faltantes": [],
+  "inesperadas": [],
+  "duplicados": {},
+  "archivos_inventariados": 4320,
+  "estados_json_inspeccionados": 720,
+  "trazas_inspeccionadas": 720,
+  "registros_recursos_inspeccionados": 720,
+  "paquetes_verificados": [
+    {
+      "archivo": "documentacion_001.zip",
+      "bytes": 120863151,
+      "sha256": "7bf7669d12f44f2aa1ad9f13124f80118f24909584be059e9b857910d98c5ab4",
+      "sha256_coincide": true,
+      "crc_correcto": true,
+      "miembros": 50,
+      "archivo_danado": null
+    },
+    {
+      "archivo": "resultados_parte_001.zip",
+      "bytes": 474380169,
+      "sha256": "88f97ecbe200214d7c7d2fd912f43c251a2d442ac683ac2a311a33ae775f7e4e",
+      "sha256_coincide": true,
+      "crc_correcto": true,
+      "miembros": 3360,
+      "archivo_danado": null
+    },
+    {
+      "archivo": "resultados_parte_002.zip",
+      "bytes": 136507193,
+      "sha256": "fe0aaf3a1d3557630a92a7006543a959e64de8a5b45cbe08fbd37705f8d0fa1a",
+      "sha256_coincide": true,
+      "crc_correcto": true,
+      "miembros": 960,
+      "archivo_danado": null
+    }
+  ],
+  "registros_reanudacion": 3,
+  "cantidad_alertas": 0,
+  "alertas_por_tipo": {},
+  "alertas": [],
+  "alcance": "Auditoria estructural y estadistica preliminar. No certifica equivalencia funcional, aislamiento multi-tenant ni validez temporal de las mediciones."
+}

@@ -1,0 +1,22 @@
+{
+    "relative_tolerance": 1e-08,
+    "absolute_tolerance": 1e-06,
+    "campaigns": {
+        "original": {
+            "conditions": 72,
+            "values_checked": 1800,
+            "differences": 0,
+            "maximum_absolute_error": 1.1368683772161603e-13
+        },
+        "complementary": {
+            "conditions": 32,
+            "values_checked": 640,
+            "differences": 0,
+            "maximum_absolute_error": 0.0
+        }
+    },
+    "total_values_checked": 2440,
+    "total_differences": 0,
+    "equivalence_verified": true,
+    "discrepancies": []
+}

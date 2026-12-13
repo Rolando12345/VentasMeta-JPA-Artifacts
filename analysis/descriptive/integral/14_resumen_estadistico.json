@@ -1,0 +1,33 @@
+{
+  "fuente": "external-evidence/VentasMeta-JPA-Experiment/auditoria_cientifica_20261127_131356/dataset_maestro.csv",
+  "sha256_fuente": "094b63797dcc50aca34d9a468f4f1aa0c86de3b8ec6792d1db167188f859056e",
+  "fuente_intacta": true,
+  "ejecuciones": 720,
+  "condiciones": 72,
+  "repeticiones_por_condicion": 10,
+  "solicitudes_totales": 1627878,
+  "solicitudes_exitosas": 1627878,
+  "solicitudes_con_error": 0,
+  "metrica_principal": "latencia_p95_ms",
+  "metricas_analizadas": 11,
+  "comparaciones_totales": 594,
+  "comparaciones_P95": 54,
+  "P95_favorables": 30,
+  "P95_desfavorables": 24,
+  "P95_sin_cambio": 0,
+  "P95_p_holm_menor_005_nominal": 19,
+  "bootstrap_replicaciones": 10000,
+  "semilla": 20261128,
+  "pruebas_rendimiento_repetidas": 0,
+  "advertencias": [
+    "Analisis complementario posterior a la campana.",
+    "La unidad estadistica es la ejecucion.",
+    "Los intervalos bootstrap son exploratorios.",
+    "La independencia temporal no esta garantizada.",
+    "T0/T1 y T2/T3 presentan diferencias de instrumentacion.",
+    "Las comparaciones no identifican efectos causales puros.",
+    "CPU por solicitud es una estimacion condicionada a la semantica y ventana del monitor.",
+    "La unidad fisica de RAM requiere verificar el monitor.",
+    "Los analisis secundarios no son confirmatorios."
+  ]
+}

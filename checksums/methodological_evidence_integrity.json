@@ -1,0 +1,111 @@
+{
+    "total_files": 13,
+    "total_bytes": 2271680,
+    "files": [
+        {
+            "file": "evidence/original/auditoria_integral.json",
+            "bytes": 1601,
+            "original_sha256": "92b0935a441ce75389744112f5c803e323c0ceb3b7ad666dd419ce93f01da2fd",
+            "candidate_sha256": "92b0935a441ce75389744112f5c803e323c0ceb3b7ad666dd419ce93f01da2fd",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/estados_individuales.json",
+            "bytes": 1647679,
+            "original_sha256": "73ef0d27470c575d83909cf9d32b179d4d3d021461c1008f35fe114a95ea332d",
+            "candidate_sha256": "73ef0d27470c575d83909cf9d32b179d4d3d021461c1008f35fe114a95ea332d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/incidencias_experimentales.json",
+            "bytes": 922,
+            "original_sha256": "aaeab14e4eaec75a2b32bca8e731cba43914fa866b91fe56a8ee7b70f0515a7c",
+            "candidate_sha256": "aaeab14e4eaec75a2b32bca8e731cba43914fa866b91fe56a8ee7b70f0515a7c",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/integridad_paquetes.json",
+            "bytes": 810,
+            "original_sha256": "c2c4126f4ec6b51beea7267b3e561a0944e9eb70e88232e05fd1eaac226fe924",
+            "candidate_sha256": "c2c4126f4ec6b51beea7267b3e561a0944e9eb70e88232e05fd1eaac226fe924",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/inventario_evidencias.csv",
+            "bytes": 506672,
+            "original_sha256": "5ca35c5a1cd7febf3275f0b62ca61a63a36b82dbff28aecb82ec375dd38938f4",
+            "candidate_sha256": "5ca35c5a1cd7febf3275f0b62ca61a63a36b82dbff28aecb82ec375dd38938f4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/inventario_metodologico.json",
+            "bytes": 2077,
+            "original_sha256": "5fade51a841c84509b77b2d4cba644cb6ef19a78f273499b907126f4337ad930",
+            "candidate_sha256": "5fade51a841c84509b77b2d4cba644cb6ef19a78f273499b907126f4337ad930",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/manifiesto_original.json",
+            "bytes": 22399,
+            "original_sha256": "71f8927d5218d6fc0b90190ac804229cce2a6d9a1b672862c354da4623723f86",
+            "candidate_sha256": "71f8927d5218d6fc0b90190ac804229cce2a6d9a1b672862c354da4623723f86",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/validacion_cientifica_avanzada.json",
+            "bytes": 601,
+            "original_sha256": "d422f42b918b047b2b88c633c7db0980316546887133fc40f567ada8480e6ddc",
+            "candidate_sha256": "d422f42b918b047b2b88c633c7db0980316546887133fc40f567ada8480e6ddc",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/original/validacion_temporal.csv",
+            "bytes": 62167,
+            "original_sha256": "0c5f40686a1f96f4a91ca72160993bf1ed7b2393b375bf716df04106a16b2156",
+            "candidate_sha256": "0c5f40686a1f96f4a91ca72160993bf1ed7b2393b375bf716df04106a16b2156",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "configuration/original/python_requirements.txt",
+            "bytes": 33,
+            "original_sha256": "073f3b0e0a147f02a050def3ee20530101ea74da3b2d0debad511f0978eb8314",
+            "candidate_sha256": "073f3b0e0a147f02a050def3ee20530101ea74da3b2d0debad511f0978eb8314",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "configuration/complementary/python_requirements.txt",
+            "bytes": 33,
+            "original_sha256": "073f3b0e0a147f02a050def3ee20530101ea74da3b2d0debad511f0978eb8314",
+            "candidate_sha256": "073f3b0e0a147f02a050def3ee20530101ea74da3b2d0debad511f0978eb8314",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/scripts/auditoria_cientifica.py",
+            "bytes": 17953,
+            "original_sha256": "13ff232561e10d56be26cb688bf81478a1c00996817701be05e4a1aa0a910b6b",
+            "candidate_sha256": "13ff232561e10d56be26cb688bf81478a1c00996817701be05e4a1aa0a910b6b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "evidence/scripts/validacion_cientifica.py",
+            "bytes": 8733,
+            "original_sha256": "dc6c19dd876ffb91d3228c43eee8b4290c115311c2e03e1cc6bcbff5dbb0b4f9",
+            "candidate_sha256": "dc6c19dd876ffb91d3228c43eee8b4290c115311c2e03e1cc6bcbff5dbb0b4f9",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        }
+    ],
+    "publication_authorized": false
+}

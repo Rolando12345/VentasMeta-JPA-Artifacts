@@ -1,0 +1,11 @@
+{
+  "consulta": "Q08",
+  "sha256_sql": "b84f437f3527de5719fcb8ae271276150695af22cd1505fd2c300545b9a9255d",
+  "escenarios": "S3_C2_O1",
+  "apariciones": 1,
+  "accesos_tablas": 1,
+  "indices": "FKo869wcli80plp3kkfemr1qto4",
+  "operadores_reales": 1,
+  "duracion_diagnostico_s": 0.276211,
+  "estado": "OK"
+}

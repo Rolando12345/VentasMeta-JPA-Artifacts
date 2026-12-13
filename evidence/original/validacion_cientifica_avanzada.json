@@ -1,0 +1,19 @@
+{
+  "ejecuciones_procesadas": 720,
+  "ejecuciones_sin_alertas": 720,
+  "combinaciones": 72,
+  "total_solicitudes": 1627878,
+  "total_exitosas": 1627878,
+  "total_errores": 0,
+  "ventanas_60_segundos": 720,
+  "total_alertas": 0,
+  "alertas_por_campo": {},
+  "alertas": [],
+  "limitaciones": [
+    "No recalcula P90, P95 y P99 desde eventos crudos.",
+    "No verifica equivalencia funcional entre tratamientos.",
+    "No verifica aislamiento multi-tenant.",
+    "No verifica individualmente timestamps de CPU y RAM.",
+    "La comparacion utiliza trazas previamente consolidadas."
+  ]
+}

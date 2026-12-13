@@ -1,0 +1,403 @@
+{
+    "total_files": 44,
+    "total_bytes": 1528742,
+    "files": [
+        {
+            "file": "analysis/descriptive/integral/01_estadistica_descriptiva.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./01_estadistica_descriptiva.csv",
+            "bytes": 177602,
+            "sha256": "cde355ea0a8acf7c4e3c9b315c1588cd3b0079f8331e1ba1fe53beef40aa40cc",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/02_comparaciones_T0.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./02_comparaciones_T0.csv",
+            "bytes": 195184,
+            "sha256": "c7f1263acf0b31dd4d3098f00b59939e34ba02c163fba0a743739db4fc58eb3e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/03_comparaciones_P95.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./03_comparaciones_P95.csv",
+            "bytes": 18185,
+            "sha256": "89624735cf798244529e0ad0dada18b2f125dab4efadcdf9ba0f39a383565806",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/04_estabilidad_temporal.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./04_estabilidad_temporal.csv",
+            "bytes": 45238,
+            "sha256": "39f92ea823859dda777f2f8c49fbf22a5aded9e7abe842c624cc9e09daa97878",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/05_convergencia_repeticiones.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./05_convergencia_repeticiones.csv",
+            "bytes": 48476,
+            "sha256": "01438c8ffa5f6f868bd4daa79ee17b6e9625c9e19b2e2b51497ff5c4e5069282",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/06_interacciones_descriptivas.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./06_interacciones_descriptivas.csv",
+            "bytes": 5404,
+            "sha256": "609a8857b258fa2fffecd4e7e2ac3f189c176d8b78198fa9aa5d1ffc9db07647",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/07_escalabilidad.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./07_escalabilidad.csv",
+            "bytes": 8154,
+            "sha256": "082a778d2de44fbc2f8cc0fa8219bfe67b0406ac0dc3c44681c02a636dcc6cde",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/08_resultados_negativos.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./08_resultados_negativos.csv",
+            "bytes": 91810,
+            "sha256": "e1c5925da98601e8c37b733df2c27239d6019d19c5e97fcc70ddba9a5af41085",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/09_balance_resultados.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./09_balance_resultados.csv",
+            "bytes": 7417,
+            "sha256": "edcbffe5b9c4e68469a90d9fc50bfab15b8a1691ac9acdd2e9bb82745fada487",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/10_ranking_descriptivo.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./10_ranking_descriptivo.csv",
+            "bytes": 38496,
+            "sha256": "fbc91674d46ce79e87b440353d2f943cfbba3031cc53b21580fc877dfdeaa3a6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/11_recursos_computacionales.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./11_recursos_computacionales.csv",
+            "bytes": 8802,
+            "sha256": "dcc0f70d639b2adb6d45fd3f1394f6b4a49940e0f8352632070436fcad7045cd",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/12_cronologia_experimental.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./12_cronologia_experimental.csv",
+            "bytes": 89978,
+            "sha256": "fbd1583469f15be8194078e6b71eaf21703cd822c74630dfec8731510f06466a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/13_mayores_intervalos_temporales.csv",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./13_mayores_intervalos_temporales.csv",
+            "bytes": 3919,
+            "sha256": "87df5156036a257319be575934c14974c13141a7cadaf87aae8f42884af05c53",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integral/14_resumen_estadistico.json",
+            "source_archive": "Evidencias_Estadisticas_VentasMeta.zip",
+            "source_member": "./14_resumen_estadistico.json",
+            "bytes": 1349,
+            "sha256": "82c6072af57f8ff5df9f64861b5c2781c629831eaaa373cf2e9066a3fed3adc9",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/cpu-original/01_cpu_por_ejecucion.csv",
+            "source_archive": "Evidencias_CPU_VentasMeta.zip",
+            "source_member": "./01_cpu_por_ejecucion.csv",
+            "bytes": 378309,
+            "sha256": "7bc5fbdf9e0157a89cf2f4e4510edaebefe6a4d82a6b0e7624d8c6d0cff98021",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/cpu-original/02_cpu_por_condicion.csv",
+            "source_archive": "Evidencias_CPU_VentasMeta.zip",
+            "source_member": "./02_cpu_por_condicion.csv",
+            "bytes": 12315,
+            "sha256": "faeecc7e829f440f85f7810e95caeaef5c9637fd1b9872ce3a2d3cbe7d30449b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/cpu-original/03_comparaciones_cpu_T0.csv",
+            "source_archive": "Evidencias_CPU_VentasMeta.zip",
+            "source_member": "./03_comparaciones_cpu_T0.csv",
+            "bytes": 7259,
+            "sha256": "73d5bd99c3ec19da31198d7ddf118d63e86992bde674e86375cd4116c09e36f3",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/cpu-original/06_resumen_eficiencia_cpu.json",
+            "source_archive": "Evidencias_CPU_VentasMeta.zip",
+            "source_member": "./06_resumen_eficiencia_cpu.json",
+            "bytes": 1427,
+            "sha256": "f956f7b2ef1590a589c481470c70b3f5019350690cf6216c0a713fb9537fc3ea",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/complementary/analisis.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Analisis_Complementario/analisis.py",
+            "bytes": 3875,
+            "sha256": "62175c365b858697f8c2698b0afc15a8514292868c03de68bb8d3aac8339d6f4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/complementary/comparaciones_pareadas.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Analisis_Complementario/comparaciones_pareadas.csv",
+            "bytes": 16813,
+            "sha256": "61a39476a06a8fdf72191b66b4e98e5cfc6f222e3be62071d391d4c4abe46fd5",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/complementary/descriptivos.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Analisis_Complementario/descriptivos.csv",
+            "bytes": 11965,
+            "sha256": "1a65786e3370ad83d5629c5f6c19fcb74cfad5d317bf87e08dcfb32bece3f823",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/complementary/escalabilidad.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Analisis_Complementario/escalabilidad.csv",
+            "bytes": 906,
+            "sha256": "066800392e55e63e721dfbc35acfe818890a338f9eff2f6766e2096d9ef9c883",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/complementary/metodologia.txt",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Analisis_Complementario/metodologia.txt",
+            "bytes": 862,
+            "sha256": "8cd509a6439f02a2e567967f37dcc91f242e756eeb3acaa86d129b21571fc9e5",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integrated-cpu/analisis.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "CPU_Integrado/analisis.py",
+            "bytes": 3609,
+            "sha256": "bdc637d7541f7a7ce51b41d9b5e007e8860c5749fd5566f29f80e04ab1f09702",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integrated-cpu/comparacion_cpu.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "CPU_Integrado/comparacion_cpu.csv",
+            "bytes": 4710,
+            "sha256": "796d6a00f0f2b48fb70729b3f41e5e93d42757300ac331ed0a184ba61339b9ed",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integrated-cpu/cpu_condiciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "CPU_Integrado/cpu_condiciones.csv",
+            "bytes": 3078,
+            "sha256": "4f05072e7298a5792e9d3270fbcbea63c3b31ec976e8b46a6c17db7e77463ebc",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/integrated-cpu/cpu_ejecuciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "CPU_Integrado/cpu_ejecuciones.csv",
+            "bytes": 38320,
+            "sha256": "574bc7c8174de8baddee932583f4410a48ad441e191533aa81e572e2dcf8a18b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/campaign-comparison/analisis.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Comparacion_Campanas/analisis.py",
+            "bytes": 4580,
+            "sha256": "396377f3ac2dd72d3b89b8f279c072bd5302ffdd3813b98808c3c9f766aa0a8b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/campaign-comparison/comparaciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Comparacion_Campanas/comparaciones.csv",
+            "bytes": 8788,
+            "sha256": "d1ac45e10497bd7e1ab87034c27617db4ec755a092ad540ed82e5de2f2c52a69",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/campaign-comparison/descriptivos.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Comparacion_Campanas/descriptivos.csv",
+            "bytes": 10761,
+            "sha256": "b80b2e55af484ea22fd5a223057e1c04af2ed519d85ad2eb1952a839d9e12bcd",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/campaign-comparison/efectos.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Comparacion_Campanas/efectos.csv",
+            "bytes": 16791,
+            "sha256": "e3b3c86d408af733625e386a34355243b23284a7cc51a208f174ad4651374ff1",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/descriptive/campaign-comparison/escalabilidad.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Comparacion_Campanas/escalabilidad.csv",
+            "bytes": 1249,
+            "sha256": "5e40db084758e2465386b532f3e5d9f2fa2222521320fa28ef6e759e4a2638b3",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/analizar.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/analizar.py",
+            "bytes": 2834,
+            "sha256": "34e0c4f54afae6769c405c51391b65b3cf51a343a10daeec08053ec996762544",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/condiciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/condiciones.csv",
+            "bytes": 11137,
+            "sha256": "96f3ebe1d3b769a2c6c1f11958ca4ffda901f63ef82ffdb8b725b293292d5a27",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/datos_figura.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/datos_figura.csv",
+            "bytes": 674,
+            "sha256": "d2dc56746aa1a0fe0c04ef1d027f6c7075a4860af41ffcb441bd7500c7cdb3e3",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/estabilidad_ejecuciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/estabilidad_ejecuciones.csv",
+            "bytes": 14309,
+            "sha256": "6f210e9d7fd8e9b2d9890ec5003cca5ceca8616e2d4c3d4272aa38f322e7db0e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/figuras.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/figuras.py",
+            "bytes": 1013,
+            "sha256": "7176768cc38b73d1d4867d839c2c83529500d6359d374da0ee932b6afa7829bc",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/recovered-temporal/intervalos.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Estabilidad_Temporal/intervalos.csv",
+            "bytes": 70852,
+            "sha256": "081a65d541bca387e89c4577be67ad5c3274167c0076bcf3218abef2f090f844",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/README.txt",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/README.txt",
+            "bytes": 670,
+            "sha256": "df2c4d07425eccdfaf59ad1fe61e67d45f45701be7c5070aebe8c7e7cdce497d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/analisis_sensibilidad.py",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/analisis_sensibilidad.py",
+            "bytes": 2641,
+            "sha256": "1b49f7a0e6361232e83d4238c55a8a47d1761aeb2d677ef7ab90e7113b86c43a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/datos_figura.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/datos_figura.csv",
+            "bytes": 1333,
+            "sha256": "06a5fcc3fd4bf5338e601e2f55f379b8cd0bb4ff44ef097cac4116125ff1266a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/estabilidad_condiciones.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/estabilidad_condiciones.csv",
+            "bytes": 5230,
+            "sha256": "eedd68d68fb58267ca78a2de765bc0c0c3c72ab185a67c3e77895b8c7daeb006",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/sensibilidad_contrastes.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/sensibilidad_contrastes.csv",
+            "bytes": 9303,
+            "sha256": "7917204331fd5fe9b478f6f7f6ab8f21948841fb6261605fa86dfb1769ae8394",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/verified-original/verificacion_hash.csv",
+            "source_archive": "VentasMeta_Reproducibilidad_Cientifica_Actualizado (2).zip",
+            "source_member": "Temporal_Original_Verificado/verificacion_hash.csv",
+            "bytes": 143115,
+            "sha256": "199e74299cb6dcfdbac7f0f728c26066597a13a4cf3b750b7c2f3ddf16aab23a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        }
+    ],
+    "publication_authorized": false
+}

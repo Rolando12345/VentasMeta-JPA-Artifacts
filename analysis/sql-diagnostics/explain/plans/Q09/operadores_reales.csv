@@ -1,0 +1,6 @@
+﻿operador,actual_first_ms,actual_last_ms,actual_rows_per_loop,loops
+"-> Sort: v1_0.fechayhora DESC, v1_0.id DESC  (cost=7.08 rows=14.1) (actual time=4.47..4.57 rows=280 loops=1)",4.47,4.57,280.0,1.0
+-> Filter: ((v1_0.usuario_id = '1403') and (v1_0.empresa_id = 162))  (cost=7.08 rows=14.1) (actual time=0.102..4.2 rows=280 loops=1),0.102,4.2,280.0,1.0
+-> Intersect rows sorted by row ID  (cost=7.08 rows=14.1) (actual time=0.101..4.09 rows=280 loops=1),0.101,4.09,280.0,1.0
+-> Index range scan on v1_0 using FKb28d98ltkhb0f8g3qypy8q2tl over (usuario_id = 1403)  (cost=0.00138..0.386 rows=280) (actual time=0.0586..0.315 rows=280 loops=1),0.0586,0.315,280.0,1.0
+-> Index range scan on v1_0 using FK1cb1vvail0yoghbhoqeu7h6mx over (empresa_id = 162)  (cost=602e-6..1.81 rows=3000) (actual time=0.0284..2.22 rows=2975 loops=1),0.0284,2.22,2975.0,1.0

@@ -1,0 +1,295 @@
+{
+    "total_files": 36,
+    "total_bytes": 37855,
+    "files": [
+        {
+            "file": "analysis/sql-diagnostics/sql/incidencias.json",
+            "bytes": 2,
+            "original_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "candidate_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/sql/inventario_evidencias.csv",
+            "bytes": 11425,
+            "original_sha256": "01efbd3bd1fc79ae8dcd20a3f8049545c26e095181a9f3aa9e01248a10f1389b",
+            "candidate_sha256": "01efbd3bd1fc79ae8dcd20a3f8049545c26e095181a9f3aa9e01248a10f1389b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/sql/resumen_diagnostico.json",
+            "bytes": 265,
+            "original_sha256": "2de4487ba415a4ec07c47f888fcc58f1568cdddc82135c4c5c9adfa2d67576e4",
+            "candidate_sha256": "2de4487ba415a4ec07c47f888fcc58f1568cdddc82135c4c5c9adfa2d67576e4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/sql/manifiesto_jars.csv",
+            "bytes": 422,
+            "original_sha256": "76441014d9b7b58548208351e8359c6610c6083c4f06c59f2863f776dab44890",
+            "candidate_sha256": "76441014d9b7b58548208351e8359c6610c6083c4f06c59f2863f776dab44890",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/sql/resultados_sql.csv",
+            "bytes": 1435,
+            "original_sha256": "5b8d26f046f9d5c637d09628b50a3d7aad55a3bc07c697d5677666eaee33d8a8",
+            "candidate_sha256": "5b8d26f046f9d5c637d09628b50a3d7aad55a3bc07c697d5677666eaee33d8a8",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/entorno.json",
+            "bytes": 241,
+            "original_sha256": "870d04ff8a20168517e5a29177e61c92332b63ef61257631a024f4a0eb6cb3d2",
+            "candidate_sha256": "870d04ff8a20168517e5a29177e61c92332b63ef61257631a024f4a0eb6cb3d2",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/incidencias.json",
+            "bytes": 2,
+            "original_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "candidate_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/indices_mysql.csv",
+            "bytes": 1469,
+            "original_sha256": "10e1e4fd14bb6a7c292869b62ac02c156b51da198c741bd80606af91d8f988f5",
+            "candidate_sha256": "10e1e4fd14bb6a7c292869b62ac02c156b51da198c741bd80606af91d8f988f5",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/inventario_evidencias.csv",
+            "bytes": 9380,
+            "original_sha256": "ad0c3fff5a30200f64bcbe6be095ef0aa47c5b14401a6f14b9a2bb655f3125ae",
+            "candidate_sha256": "ad0c3fff5a30200f64bcbe6be095ef0aa47c5b14401a6f14b9a2bb655f3125ae",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/resultados_explain.csv",
+            "bytes": 1836,
+            "original_sha256": "89317e1f0f762ef2756cc0695cde1b06dc7472c9dd3aeb657fb7cf361196e3dd",
+            "candidate_sha256": "89317e1f0f762ef2756cc0695cde1b06dc7472c9dd3aeb657fb7cf361196e3dd",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/resumen_explain.json",
+            "bytes": 198,
+            "original_sha256": "0fb36a6db325e68f548f6d6078dd7dff87725d7eb114007292fb1a753dde6907",
+            "candidate_sha256": "0fb36a6db325e68f548f6d6078dd7dff87725d7eb114007292fb1a753dde6907",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/validacion_escala_s3.csv",
+            "bytes": 235,
+            "original_sha256": "993071fbc0e9b8e580bc620702567301537f63b3ba0d78108c9b72c4998471d7",
+            "candidate_sha256": "993071fbc0e9b8e580bc620702567301537f63b3ba0d78108c9b72c4998471d7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q01/operadores_reales.csv",
+            "bytes": 372,
+            "original_sha256": "e93e138464bf02ae804c60c041bd0b600746fd7eda2ea94e1d6c87b03888fec3",
+            "candidate_sha256": "e93e138464bf02ae804c60c041bd0b600746fd7eda2ea94e1d6c87b03888fec3",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q01/resultado.json",
+            "bytes": 341,
+            "original_sha256": "664064ac9913ab31a2752e28f8117de00296e00c9bd3d220f0deda667a097fb4",
+            "candidate_sha256": "664064ac9913ab31a2752e28f8117de00296e00c9bd3d220f0deda667a097fb4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q02/operadores_reales.csv",
+            "bytes": 242,
+            "original_sha256": "476f4fa49a8d03e3a156a14e24edb0024e2b8515eab20eaa76565e4929699dd4",
+            "candidate_sha256": "476f4fa49a8d03e3a156a14e24edb0024e2b8515eab20eaa76565e4929699dd4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q02/resultado.json",
+            "bytes": 314,
+            "original_sha256": "3aac2ff6cd6cc0d59160c1b27b27712ac1d2cdf4a8bcc950e5deacd46946586d",
+            "candidate_sha256": "3aac2ff6cd6cc0d59160c1b27b27712ac1d2cdf4a8bcc950e5deacd46946586d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q03/operadores_reales.csv",
+            "bytes": 990,
+            "original_sha256": "495ebe7a00a61d34cf2107df49ac3dfb4975d0d9a7ff837c9590d42545e09499",
+            "candidate_sha256": "495ebe7a00a61d34cf2107df49ac3dfb4975d0d9a7ff837c9590d42545e09499",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q03/resultado.json",
+            "bytes": 362,
+            "original_sha256": "b24b5a36ed071722f14c8d29237f24e72813d8dc1a3c29bee3d609684270be2b",
+            "candidate_sha256": "b24b5a36ed071722f14c8d29237f24e72813d8dc1a3c29bee3d609684270be2b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q04/operadores_reales.csv",
+            "bytes": 536,
+            "original_sha256": "efc5a22a0b36e70fd17499b0ea55c70962c3038448d28a3bcc9f1267f3538626",
+            "candidate_sha256": "efc5a22a0b36e70fd17499b0ea55c70962c3038448d28a3bcc9f1267f3538626",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q04/resultado.json",
+            "bytes": 323,
+            "original_sha256": "18bb4ce9f967ffacedaa8842305ff5957d4b94e54acbd3ed8d761f741374a46e",
+            "candidate_sha256": "18bb4ce9f967ffacedaa8842305ff5957d4b94e54acbd3ed8d761f741374a46e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q05/operadores_reales.csv",
+            "bytes": 737,
+            "original_sha256": "c6553b85160e954ec66aea088aabfad6f25db312c94ace3deff5c20c80d96cf9",
+            "candidate_sha256": "c6553b85160e954ec66aea088aabfad6f25db312c94ace3deff5c20c80d96cf9",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q05/resultado.json",
+            "bytes": 331,
+            "original_sha256": "48ef9c4efd6c06de53604a9351a6af074e5d0cca2b84358cabcd94988bd0325a",
+            "candidate_sha256": "48ef9c4efd6c06de53604a9351a6af074e5d0cca2b84358cabcd94988bd0325a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q06/operadores_reales.csv",
+            "bytes": 347,
+            "original_sha256": "ec217a999eecacc762ecee58f9c3b425cb648fdc118318928061857ab2b923a6",
+            "candidate_sha256": "ec217a999eecacc762ecee58f9c3b425cb648fdc118318928061857ab2b923a6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q06/resultado.json",
+            "bytes": 314,
+            "original_sha256": "1c173bddf94d0f41815057e0ec9c691f9ad384317eb932729496b73c001d4bb1",
+            "candidate_sha256": "1c173bddf94d0f41815057e0ec9c691f9ad384317eb932729496b73c001d4bb1",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q07/operadores_reales.csv",
+            "bytes": 357,
+            "original_sha256": "9e06dc56666e5482babe2a93c3f826014f3cf98beb956b7206fdb2d392029ae3",
+            "candidate_sha256": "9e06dc56666e5482babe2a93c3f826014f3cf98beb956b7206fdb2d392029ae3",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q07/resultado.json",
+            "bytes": 314,
+            "original_sha256": "6d32b246c83ce8d326003ff84c2cf88170d90cbc9d73f5ce7f5f30a76651cf3d",
+            "candidate_sha256": "6d32b246c83ce8d326003ff84c2cf88170d90cbc9d73f5ce7f5f30a76651cf3d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q08/operadores_reales.csv",
+            "bytes": 240,
+            "original_sha256": "c7d3ef94645fce38ea1789aad9287317b294d4ea0a59e57ea5b59f7fcdc3ef20",
+            "candidate_sha256": "c7d3ef94645fce38ea1789aad9287317b294d4ea0a59e57ea5b59f7fcdc3ef20",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q08/resultado.json",
+            "bytes": 314,
+            "original_sha256": "8dde97442822c349748ffebbaf1ad9765258116d38c2e72f3883540dc2d1e6e4",
+            "candidate_sha256": "8dde97442822c349748ffebbaf1ad9765258116d38c2e72f3883540dc2d1e6e4",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q09/operadores_reales.csv",
+            "bytes": 854,
+            "original_sha256": "778e777a324419f19a7d13496e61c52d392b935af448fd20e70e8cac8f150726",
+            "candidate_sha256": "778e777a324419f19a7d13496e61c52d392b935af448fd20e70e8cac8f150726",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q09/resultado.json",
+            "bytes": 361,
+            "original_sha256": "8b7fbf4ef6612c5330f15a43979c22c60e441fbd43e766ea7879216f16d0224d",
+            "candidate_sha256": "8b7fbf4ef6612c5330f15a43979c22c60e441fbd43e766ea7879216f16d0224d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q10/operadores_reales.csv",
+            "bytes": 949,
+            "original_sha256": "acd433b325e52dda5ea7dff426a72cdd0ad4964e57f49041dbbfa3437cb47716",
+            "candidate_sha256": "acd433b325e52dda5ea7dff426a72cdd0ad4964e57f49041dbbfa3437cb47716",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q10/resultado.json",
+            "bytes": 331,
+            "original_sha256": "ed6d12ca5b795b565dd003734c4eefb77ce82cbe0c2692fa342ad4787d54429d",
+            "candidate_sha256": "ed6d12ca5b795b565dd003734c4eefb77ce82cbe0c2692fa342ad4787d54429d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q11/operadores_reales.csv",
+            "bytes": 347,
+            "original_sha256": "784c51f86512d6c6b8612b3abf53aaefde647ed32cfa818ed7f7507d6e809fd7",
+            "candidate_sha256": "784c51f86512d6c6b8612b3abf53aaefde647ed32cfa818ed7f7507d6e809fd7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q11/resultado.json",
+            "bytes": 314,
+            "original_sha256": "0cd2847228e2873b21d0564a9c88d73d160dd30f24073b56aebfd9c17f67741a",
+            "candidate_sha256": "0cd2847228e2873b21d0564a9c88d73d160dd30f24073b56aebfd9c17f67741a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q12/operadores_reales.csv",
+            "bytes": 994,
+            "original_sha256": "9ff84f8bdd5fe188b039a802949951ad347d0afed872b6ffe6ffddfbcfe0e2cc",
+            "candidate_sha256": "9ff84f8bdd5fe188b039a802949951ad347d0afed872b6ffe6ffddfbcfe0e2cc",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sql-diagnostics/explain/plans/Q12/resultado.json",
+            "bytes": 361,
+            "original_sha256": "9ee440cea292a4e9cff421d38c3de4e644c6a45950c296ccd175d0f491fd12f7",
+            "candidate_sha256": "9ee440cea292a4e9cff421d38c3de4e644c6a45950c296ccd175d0f491fd12f7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        }
+    ],
+    "publication_authorized": false
+}

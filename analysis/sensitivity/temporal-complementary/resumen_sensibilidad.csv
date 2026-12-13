@@ -1,0 +1,7 @@
+﻿operacion,metrica,contrastes,direccion_coincidente,direccion_diferente,mediana_diferencia_absoluta_pp,maxima_diferencia_absoluta_pp,cambios_clasificacion_5,cambios_clasificacion_10,cambios_clasificacion_20
+TODAS,p95_ms,24,17,7,2.3780280232040543,31.468265923913776,9,6,2
+TODAS,throughput_req_s,24,19,5,0.40050081702969187,3.212547556811675,1,1,0
+O1,p95_ms,12,8,4,2.336878378079854,31.468265923913776,5,3,1
+O1,throughput_req_s,12,8,4,0.42901716068642176,3.212547556811675,0,1,0
+O2,p95_ms,12,9,3,2.3780280232040543,19.14885952342281,4,3,1
+O2,throughput_req_s,12,11,1,0.25019877219440356,3.186958448672795,1,0,0

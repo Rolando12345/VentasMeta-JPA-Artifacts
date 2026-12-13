@@ -1,0 +1,32 @@
+{
+  "ejecuciones_esperadas": 720,
+  "ejecuciones_procesadas": 720,
+  "errores_procesamiento": 0,
+  "resumenes_originales_reproducidos": 720,
+  "cobertura_completa": 720,
+  "cobertura_al_menos_99_percent": 720,
+  "ejecuciones_con_incidencias": 0,
+  "condiciones_generadas": 72,
+  "condiciones_completas": 72,
+  "comparaciones_T0": 54,
+  "diferencia_absoluta_media_metodos_percent": 0.11707055862123836,
+  "diferencia_absoluta_mediana_metodos_percent": 0.080382057397008,
+  "diferencia_absoluta_maxima_metodos_percent": 1.3763217731463184,
+  "cobertura_minima_percent": 100.0,
+  "intervalo_mediano_entre_ejecuciones_s": 0.5037935376167297,
+  "intervalo_maximo_observado_s": 0.9962866306304932,
+  "unidad_cpu": "ms CPU JVM por solicitud exitosa",
+  "unidad_memoria": "MiB RSS",
+  "dataset_maestro_intacto": true,
+  "sha256_dataset_maestro": "094b63797dcc50aca34d9a468f4f1aa0c86de3b8ec6792d1db167188f859056e",
+  "pruebas_rendimiento_repetidas": 0,
+  "advertencias": [
+    "CPU integrada estimada mediante porcentajes e intervalos observados.",
+    "Se aproxima el uso de CPU uniforme dentro de cada intervalo de muestreo.",
+    "Los timestamps se registran despues de consultar CPU y memoria.",
+    "No se extrapolan intervalos sin cobertura.",
+    "No incluye CPU de MySQL ni k6.",
+    "No representa el costo individual exacto de una solicitud.",
+    "Comparaciones descriptivas no causales."
+  ]
+}

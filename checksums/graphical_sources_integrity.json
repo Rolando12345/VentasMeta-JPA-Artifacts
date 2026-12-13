@@ -1,0 +1,111 @@
+{
+    "total_files": 7,
+    "total_bytes": 24223,
+    "files": [
+        {
+            "file": "figures/scripts/build.py",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "06_Scripts_Python/build.py",
+            "bytes": 11950,
+            "sha256": "106b95198e80ee125262e64afa569ba00a2053da96a76ba8b754a37f6d1aa326",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_04.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_04.csv",
+            "bytes": 2085,
+            "sha256": "9940bbeeb53555363b30670b6ae36353d4f293cc6e073e265221d3917c6c3fe6",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_05.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_05.csv",
+            "bytes": 3506,
+            "sha256": "194ae16ea9077bd64466d14f8330c4a990d69666d1b9dbfce7f8e83c82618783",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_06.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_06.csv",
+            "bytes": 1870,
+            "sha256": "fc8d462bc90667c9ddcac19c84ce08473eb7d10e4750fb9e8d8244874c3c5f55",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_07.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_07.csv",
+            "bytes": 1110,
+            "sha256": "22a6b8e5ead75eebc161a61615873c070b7d0ebafc269bb6faff937a3700f431",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_08.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_08.csv",
+            "bytes": 1872,
+            "sha256": "86f5f2c7aab43e1031efe6e8c8993e8aba8f280a7196fce94fd216be317fd496",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "figures/data/Figure_09.csv",
+            "source_archive": "Figuras_VentasMeta_Paper.zip",
+            "source_member": "05_Datos_CSV/Figure_09.csv",
+            "bytes": 1830,
+            "sha256": "434420a79c6b8d829127bfef391f892ec1687708ed3eb90f44921b7652cff2d4",
+            "integrity_verified": true,
+            "privacy_review": "pending",
+            "execution_verified": false
+        }
+    ],
+    "figure_mapping": [
+        {
+            "manuscript_figure": 3,
+            "original_figure": 4,
+            "data_file": "figures/data/Figure_04.csv"
+        },
+        {
+            "manuscript_figure": 4,
+            "original_figure": 5,
+            "data_file": "figures/data/Figure_05.csv"
+        },
+        {
+            "manuscript_figure": 5,
+            "original_figure": 6,
+            "data_file": "figures/data/Figure_06.csv"
+        },
+        {
+            "manuscript_figure": 6,
+            "original_figure": 7,
+            "data_file": "figures/data/Figure_07.csv"
+        },
+        {
+            "manuscript_figure": 7,
+            "original_figure": 8,
+            "data_file": "figures/data/Figure_08.csv"
+        },
+        {
+            "manuscript_figure": 8,
+            "original_figure": 9,
+            "data_file": "figures/data/Figure_09.csv"
+        }
+    ],
+    "portability_verified": false,
+    "graphical_reproduction_verified": false,
+    "publication_authorized": false
+}

@@ -1,0 +1,9 @@
+﻿tabla,esperado,actual,coincide
+empresa,20,20,True
+cliente,10000,10000,True
+usuario,200,200,True
+rol,3,3,True
+usuario_roles,200,200,True
+inventario,12000,12000,True
+venta,60000,60000,True
+producto_vendido,180000,180000,True

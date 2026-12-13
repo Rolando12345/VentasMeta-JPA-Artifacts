@@ -1,0 +1,136 @@
+{
+    "file": "results/VentasMeta_JPA_Experimental_Results.xlsx",
+    "sha256": "79ae20d7d77da95c8b34a8a36ddd2c42b51e586d1104bd6c9626ea9892c082d0",
+    "bytes": 884326,
+    "worksheets": 20,
+    "original_runs": 720,
+    "complementary_runs": 160,
+    "total_runs": 880,
+    "total_requests": 2112167,
+    "verified_cells": 115654,
+    "sources_unchanged": true,
+    "numeric_comparison": "Excel precision tolerance",
+    "sources": [
+        {
+            "sheet": "Original_720",
+            "source": "data/original/dataset_maestro.csv",
+            "rows": 720,
+            "columns": 39,
+            "source_sha256": "030b9989677de3e74c82320a04d96ac19a8585e524555c93d6117c76ad413a9f"
+        },
+        {
+            "sheet": "Complementary_160",
+            "source": "data/complementary/dataset_complementario.csv",
+            "rows": 160,
+            "columns": 45,
+            "source_sha256": "96657fddcca1c9ed875f7075626552716ab76d90693aaea37aee12b6a5691f60"
+        },
+        {
+            "sheet": "Descriptive_Original",
+            "source": "analysis/descriptive/integral/01_estadistica_descriptiva.csv",
+            "rows": 792,
+            "columns": 18,
+            "source_sha256": "cde355ea0a8acf7c4e3c9b315c1588cd3b0079f8331e1ba1fe53beef40aa40cc"
+        },
+        {
+            "sheet": "Descriptive_Complementary",
+            "source": "analysis/inferential/complementary/descriptivos.csv",
+            "rows": 32,
+            "columns": 29,
+            "source_sha256": "1a65786e3370ad83d5629c5f6c19fcb74cfad5d317bf87e08dcfb32bece3f823"
+        },
+        {
+            "sheet": "Inferential_Original",
+            "source": "analysis/descriptive/integral/02_comparaciones_T0.csv",
+            "rows": 594,
+            "columns": 27,
+            "source_sha256": "c7f1263acf0b31dd4d3098f00b59939e34ba02c163fba0a743739db4fc58eb3e"
+        },
+        {
+            "sheet": "Inferential_Complementary",
+            "source": "analysis/inferential/complementary/comparaciones_pareadas.csv",
+            "rows": 120,
+            "columns": 14,
+            "source_sha256": "61a39476a06a8fdf72191b66b4e98e5cfc6f222e3be62071d391d4c4abe46fd5"
+        },
+        {
+            "sheet": "CPU_Original",
+            "source": "analysis/descriptive/cpu-original/01_cpu_por_ejecucion.csv",
+            "rows": 720,
+            "columns": 37,
+            "source_sha256": "040fb99cc80a129795916e0f6bf3a8de375c515b4cd2d763fda3e99df6288c85"
+        },
+        {
+            "sheet": "CPU_Original_Conditions",
+            "source": "analysis/descriptive/cpu-original/02_cpu_por_condicion.csv",
+            "rows": 72,
+            "columns": 16,
+            "source_sha256": "faeecc7e829f440f85f7810e95caeaef5c9637fd1b9872ce3a2d3cbe7d30449b"
+        },
+        {
+            "sheet": "CPU_Integrated",
+            "source": "analysis/descriptive/integrated-cpu/cpu_ejecuciones.csv",
+            "rows": 160,
+            "columns": 18,
+            "source_sha256": "574bc7c8174de8baddee932583f4410a48ad441e191533aa81e572e2dcf8a18b"
+        },
+        {
+            "sheet": "CPU_Integrated_Conditions",
+            "source": "analysis/descriptive/integrated-cpu/cpu_condiciones.csv",
+            "rows": 32,
+            "columns": 10,
+            "source_sha256": "4f05072e7298a5792e9d3270fbcbea63c3b31ec976e8b46a6c17db7e77463ebc"
+        },
+        {
+            "sheet": "Campaign_Comparison",
+            "source": "analysis/descriptive/campaign-comparison/efectos.csv",
+            "rows": 192,
+            "columns": 9,
+            "source_sha256": "e3b3c86d408af733625e386a34355243b23284a7cc51a208f174ad4651374ff1"
+        },
+        {
+            "sheet": "Scalability_Original",
+            "source": "analysis/descriptive/integral/07_escalabilidad.csv",
+            "rows": 72,
+            "columns": 11,
+            "source_sha256": "082a778d2de44fbc2f8cc0fa8219bfe67b0406ac0dc3c44681c02a636dcc6cde"
+        },
+        {
+            "sheet": "Scalability_Complementary",
+            "source": "analysis/inferential/complementary/escalabilidad.csv",
+            "rows": 16,
+            "columns": 6,
+            "source_sha256": "066800392e55e63e721dfbc35acfe818890a338f9eff2f6766e2096d9ef9c883"
+        },
+        {
+            "sheet": "Temporal_Original",
+            "source": "analysis/sensitivity/verified-original/estabilidad_condiciones.csv",
+            "rows": 72,
+            "columns": 8,
+            "source_sha256": "eedd68d68fb58267ca78a2de765bc0c0c3c72ab185a67c3e77895b8c7daeb006"
+        },
+        {
+            "sheet": "Temporal_Complementary",
+            "source": "analysis/sensitivity/temporal-complementary/medias_condiciones.csv",
+            "rows": 192,
+            "columns": 13,
+            "source_sha256": "054983dcabc9b5f53b31129db0264d0a267cec12d46e55f28d98a7f22c8c6328"
+        },
+        {
+            "sheet": "Pareto",
+            "source": "analysis/pareto/fronteras_pareto.csv",
+            "rows": 312,
+            "columns": 14,
+            "source_sha256": "663a27ec5e6900af8baecaf233e81100410629b2a1ef326f36716125e25d2c1f"
+        },
+        {
+            "sheet": "Decision_Framework",
+            "source": "analysis/decision-framework/matriz_decision.csv",
+            "rows": 234,
+            "columns": 26,
+            "source_sha256": "d313d91fd9dfd1fd7bbb31b3bbf887a601f1698b7efba3f635cc1c4bcdfee65c"
+        }
+    ],
+    "privacy_review": "pending",
+    "publication_authorized": false
+}

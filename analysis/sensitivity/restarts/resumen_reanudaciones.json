@@ -1,0 +1,155 @@
+{
+  "fecha_analisis_utc": "2026-12-01T21:15:42.633601+00:00",
+  "tipo": "ANALISIS_RETROSPECTIVO_DE_SENSIBILIDAD",
+  "dataset_sha256": "094b63797dcc50aca34d9a468f4f1aa0c86de3b8ec6792d1db167188f859056e",
+  "dataset_original_modificado": false,
+  "auditoria_dataset": {
+    "ejecuciones": 720,
+    "condiciones": 72,
+    "solicitudes": 1627878,
+    "exitosas": 1627878,
+    "errores": 0
+  },
+  "reanudaciones": 3,
+  "ejecuciones_originales": 720,
+  "ejecuciones_sensibilidad": 717,
+  "ids_excluidos_analiticamente": [
+    "T0_O2_S1_VU10_R03",
+    "T2_O1_S2_VU1_R06",
+    "T3_O2_S2_VU25_R10"
+  ],
+  "repeticiones_afectadas": 30,
+  "comparaciones_antes_despues": 12,
+  "comparaciones_condiciones": 12,
+  "comparaciones_tratamientos": 216,
+  "segmentos": [
+    {
+      "segmento": 1,
+      "primera_posicion": 1,
+      "ultima_posicion": 42,
+      "ejecuciones": 42,
+      "primera_prueba": "T0_O1_S1_VU1_R01",
+      "ultima_prueba": "T0_O2_S1_VU10_R02",
+      "inicio": "2026-11-24T07:10:26-05:00",
+      "fin": "2026-11-24T09:40:37-05:00"
+    },
+    {
+      "segmento": 2,
+      "primera_posicion": 43,
+      "ultima_posicion": 365,
+      "ejecuciones": 323,
+      "primera_prueba": "T0_O2_S1_VU10_R03",
+      "ultima_prueba": "T2_O1_S2_VU1_R05",
+      "inicio": "2026-11-25T11:27:51-05:00",
+      "fin": "2026-11-26T06:49:48-05:00"
+    },
+    {
+      "segmento": 3,
+      "primera_posicion": 366,
+      "ultima_posicion": 479,
+      "ejecuciones": 114,
+      "primera_prueba": "T2_O1_S2_VU1_R06",
+      "ultima_prueba": "T3_O2_S2_VU25_R09",
+      "inicio": "2026-11-26T11:20:14-05:00",
+      "fin": "2026-11-26T18:09:30-05:00"
+    },
+    {
+      "segmento": 4,
+      "primera_posicion": 480,
+      "ultima_posicion": 720,
+      "ejecuciones": 241,
+      "primera_prueba": "T3_O2_S2_VU25_R10",
+      "ultima_prueba": "T3_O2_S3_VU25_R10",
+      "inicio": "2026-11-26T20:06:39-05:00",
+      "fin": "2026-11-27T10:33:49-05:00"
+    }
+  ],
+  "respaldos": [
+    {
+      "reanudacion": "R1",
+      "carpeta": "respaldo_reanudacion_20261125_112559",
+      "identificadores": 43,
+      "paquetes_completos": 42,
+      "paquetes_incompletos": 1,
+      "completadas_registradas": 42,
+      "siguiente_presente": true,
+      "resumen_csv_presente": true
+    },
+    {
+      "reanudacion": "R2",
+      "carpeta": "respaldo_reanudacion_20261126_111022",
+      "identificadores": 365,
+      "paquetes_completos": 365,
+      "paquetes_incompletos": 0,
+      "completadas_registradas": 365,
+      "siguiente_presente": false,
+      "resumen_csv_presente": true
+    },
+    {
+      "reanudacion": "R3",
+      "carpeta": "respaldo_reanudacion_20261126_195213",
+      "identificadores": 480,
+      "paquetes_completos": 479,
+      "paquetes_incompletos": 1,
+      "completadas_registradas": 479,
+      "siguiente_presente": true,
+      "resumen_csv_presente": true
+    }
+  ],
+  "metricas": {
+    "P95": {
+      "comparaciones": 54,
+      "cambios_signo": 0,
+      "comparaciones_modificadas": 5,
+      "max_diferencia_absoluta_pp": 1.4061192793943214,
+      "cambios_clase_5": 1,
+      "cambios_clase_10": 0,
+      "cambios_clase_20": 0
+    },
+    "Throughput": {
+      "comparaciones": 54,
+      "cambios_signo": 0,
+      "comparaciones_modificadas": 5,
+      "max_diferencia_absoluta_pp": 0.2933742725061168,
+      "cambios_clase_5": 0,
+      "cambios_clase_10": 0,
+      "cambios_clase_20": 0
+    },
+    "CPU": {
+      "comparaciones": 54,
+      "cambios_signo": 0,
+      "comparaciones_modificadas": 5,
+      "max_diferencia_absoluta_pp": 1.935516506854106,
+      "cambios_clase_5": 0,
+      "cambios_clase_10": 0,
+      "cambios_clase_20": 0
+    },
+    "RSS": {
+      "comparaciones": 54,
+      "cambios_signo": 0,
+      "comparaciones_modificadas": 5,
+      "max_diferencia_absoluta_pp": 3.4838444317390254,
+      "cambios_clase_5": 1,
+      "cambios_clase_10": 0,
+      "cambios_clase_20": 0
+    }
+  },
+  "umbrales_practicos_retrospectivos_pct": [
+    5,
+    10,
+    20
+  ],
+  "limitaciones": [
+    "Los respaldos son acumulativos.",
+    "La presencia de seis archivos no demuestra por si sola la aceptacion de un intento.",
+    "La evidencia incompleta no permite determinar el numero total de intentos interrumpidos.",
+    "Las comparaciones antes y despues son descriptivas.",
+    "El reinicio no fue asignado aleatoriamente.",
+    "La tercera reanudacion solo tiene una repeticion posterior.",
+    "La exclusion analitica no modifica el dataset oficial.",
+    "No se demuestra ausencia de efectos persistentes del reinicio.",
+    "Los umbrales practicos no son pruebas de significacion.",
+    "Las medias de P95 corresponden a percentiles por ejecucion, no a percentiles de solicitudes agrupadas.",
+    "Los hashes de los respaldos son calculados retrospectivamente."
+  ]
+}

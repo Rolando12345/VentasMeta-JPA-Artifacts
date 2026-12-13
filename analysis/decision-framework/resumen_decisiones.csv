@@ -1,0 +1,13 @@
+﻿campana,operacion,umbral_pct,alternativas_evaluadas,beneficio_p95_relevante,deterioro_p95_relevante,cambio_reducido_p95,no_dominados,candidatos,respaldo_convergente,candidatos_con_compromisos,conflictos_practicos
+Original,O1,5.0,27,17,2,8,17,13,5,1,1
+Original,O1,10.0,27,15,1,11,17,12,4,0,0
+Original,O1,20.0,27,9,1,17,17,8,3,0,0
+Original,O2,5.0,27,4,8,15,19,3,0,0,0
+Original,O2,10.0,27,3,4,20,19,3,0,0,0
+Original,O2,20.0,27,1,0,26,19,1,0,0,0
+Complementaria,O1,5.0,12,8,1,3,7,4,0,0,1
+Complementaria,O1,10.0,12,6,0,6,7,4,0,0,0
+Complementaria,O1,20.0,12,4,0,8,7,3,0,0,0
+Complementaria,O2,5.0,12,3,4,5,9,3,0,1,0
+Complementaria,O2,10.0,12,0,0,12,9,0,0,0,0
+Complementaria,O2,20.0,12,0,0,12,9,0,0,0,0

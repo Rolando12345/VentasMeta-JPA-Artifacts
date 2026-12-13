@@ -1,0 +1,107 @@
+{
+    "total_scripts": 10,
+    "total_bytes": 265472,
+    "scripts": [
+        {
+            "file": "analysis/descriptive/analisis_cientifico.py",
+            "bytes": 21828,
+            "original_sha256": "f952442adc81d92cf4e71d02eb43ab499475b616d26238a56a8db3fc9f68ecc9",
+            "candidate_sha256": "f952442adc81d92cf4e71d02eb43ab499475b616d26238a56a8db3fc9f68ecc9",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/descriptive/resultados_paper.py",
+            "bytes": 5242,
+            "original_sha256": "c4a5715d7ffd565be555ab8bad0adeb4904983246aeb7d59c7db333263e6b8fa",
+            "candidate_sha256": "c4a5715d7ffd565be555ab8bad0adeb4904983246aeb7d59c7db333263e6b8fa",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/descriptive/analisis_estadistico_integral.py",
+            "bytes": 38761,
+            "original_sha256": "bed7a3a3f3af2907dea792a56a17629228859eab1be4dc52365aecebeed393fc",
+            "candidate_sha256": "bed7a3a3f3af2907dea792a56a17629228859eab1be4dc52365aecebeed393fc",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/descriptive/eficiencia_cpu_definitiva.py",
+            "bytes": 27659,
+            "original_sha256": "40c459d51312595da4d983254d0f6f37bd34b5c24ac54dbfea4584a53ebe031b",
+            "candidate_sha256": "40c459d51312595da4d983254d0f6f37bd34b5c24ac54dbfea4584a53ebe031b",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/inferential/analisis_convergencia_estadistica.py",
+            "bytes": 33092,
+            "original_sha256": "7947d5deb33f1a6b57ab2cc3e19b516e2669e0a7e216ff18bbfcd4b85c36524d",
+            "candidate_sha256": "7947d5deb33f1a6b57ab2cc3e19b516e2669e0a7e216ff18bbfcd4b85c36524d",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/pareto/analisis_interacciones_pareto.py",
+            "bytes": 35657,
+            "original_sha256": "a11fa071668c135e848110ccd4492f93a87e5739b450f5729409fcca36720035",
+            "candidate_sha256": "a11fa071668c135e848110ccd4492f93a87e5739b450f5729409fcca36720035",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/sensitivity/analisis_reanudaciones.py",
+            "bytes": 24359,
+            "original_sha256": "e82c34cdc870284ae3211f1ef4ac05a29005dfbaf348428beb90b008520a59f3",
+            "candidate_sha256": "e82c34cdc870284ae3211f1ef4ac05a29005dfbaf348428beb90b008520a59f3",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/sensitivity/analisis_temporal_original.py",
+            "bytes": 12776,
+            "original_sha256": "3072fb70a294d9fab65c9df64c20e927c5a149ffe538bbc0d13ab63137b97b2c",
+            "candidate_sha256": "3072fb70a294d9fab65c9df64c20e927c5a149ffe538bbc0d13ab63137b97b2c",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/sensitivity/analisis_temporal_complementario.py",
+            "bytes": 33535,
+            "original_sha256": "69be678940e342c8bc28877ef901a484a266249fcdc0575ac0c4cb364abba3f2",
+            "candidate_sha256": "69be678940e342c8bc28877ef901a484a266249fcdc0575ac0c4cb364abba3f2",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        },
+        {
+            "file": "analysis/decision-framework/framework_decision_jpa.py",
+            "bytes": 32563,
+            "original_sha256": "6d6f3d6997cd672bd1c2af7b4378cf8f84b71d64631db6031a2ca2fb51693370",
+            "candidate_sha256": "6d6f3d6997cd672bd1c2af7b4378cf8f84b71d64631db6031a2ca2fb51693370",
+            "integrity_verified": true,
+            "portability_review": "pending",
+            "privacy_review": "pending",
+            "execution_verified": false
+        }
+    ],
+    "publication_authorized": false
+}

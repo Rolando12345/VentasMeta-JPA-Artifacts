@@ -1,0 +1,9 @@
+{
+  "escenarios_planificados": 16,
+  "escenarios_completados": 16,
+  "incidencias": 0,
+  "performance_schema_restaurado": true,
+  "campana": "diagnostico_independiente",
+  "incluido_en_880_ejecuciones": false,
+  "fecha_final": "2026-12-01T15:01:09.661033"
+}

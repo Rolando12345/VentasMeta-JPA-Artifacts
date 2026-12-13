@@ -1,0 +1,2 @@
+﻿operador,actual_first_ms,actual_last_ms,actual_rows_per_loop,loops
+"-> Index range scan on p1_0 using FKssaaq1yqijvn9q87l4y6xdcoi over (venta_id = 368157) OR (venta_id = 368297) OR (28 more), with index condition: (p1_0.venta_id in (370841,369396,369709,370399,369383,368157,370142,368416,370736,370762,369577,369776,369136,368297,369110,368873,370968,370047,369822,370631,369995,370905,370591,368903,369205,369039,368936,370382,369701,370102))  (cost=48 rows=90) (actual time=0.0638..0.584 rows=90 loops=1)",0.0638,0.584,90.0,1.0

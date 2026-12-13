@@ -1,0 +1,33 @@
+{
+    "datasets": [
+        {
+            "campaign": "original",
+            "file": "data/original/dataset_maestro.csv",
+            "records": 720,
+            "columns": 39,
+            "successful_requests": 1627878,
+            "paths_normalized": 3600,
+            "scientific_values_preserved": true,
+            "original_file_unchanged": true,
+            "original_sha256": "094b63797dcc50aca34d9a468f4f1aa0c86de3b8ec6792d1db167188f859056e",
+            "published_candidate_sha256": "030b9989677de3e74c82320a04d96ac19a8585e524555c93d6117c76ad413a9f",
+            "privacy_review": "pending_final_review"
+        },
+        {
+            "campaign": "complementary",
+            "file": "data/complementary/dataset_complementario.csv",
+            "records": 160,
+            "columns": 45,
+            "successful_requests": 484289,
+            "paths_normalized": 800,
+            "scientific_values_preserved": true,
+            "original_file_unchanged": true,
+            "original_sha256": "2180a4389ecc8615e84dfbe1e5a094246543928314ddb691b6f4c35d2b128822",
+            "published_candidate_sha256": "96657fddcca1c9ed875f7075626552716ab76d90693aaea37aee12b6a5691f60",
+            "privacy_review": "pending_final_review"
+        }
+    ],
+    "total_records": 880,
+    "total_successful_requests": 2112167,
+    "publication_authorized": false
+}

@@ -1,0 +1,6 @@
+﻿operador,actual_first_ms,actual_last_ms,actual_rows_per_loop,loops
+-> Nested loop left join  (cost=0.7 rows=1) (actual time=0.0206..0.0259 rows=1 loops=1),0.0206,0.0259,1.0,1.0
+-> Nested loop left join  (cost=0.35 rows=1) (actual time=0.012..0.0168 rows=1 loops=1),0.012,0.0168,1.0,1.0
+-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=200e-6..300e-6 rows=1 loops=1),0.0002,0.0003,1.0,1.0
+-> Covering index lookup on r1_0 using FKqblnumndby0ftm4c7sg6uso6p (usuario_id=1403)  (cost=0.35 rows=1) (actual time=0.0102..0.0146 rows=1 loops=1),0.0102,0.0146,1.0,1.0
+-> Single-row index lookup on r1_1 using PRIMARY (id=r1_0.rol_id)  (cost=0.35 rows=1) (actual time=0.0075..0.0076 rows=1 loops=1),0.0075,0.0076,1.0,1.0

@@ -1,0 +1,476 @@
+{
+    "total_files": 67,
+    "total_bytes": 2859537,
+    "files": [
+        {
+            "file": "analysis/inferential/convergence/clasificacion_umbrales.csv",
+            "bytes": 97702,
+            "sha256": "22b428022657bf17471568540c6f3ad051b74a17ab0a68ccc64a01448b5b8612",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/convergencia_contrastes.csv",
+            "bytes": 194210,
+            "sha256": "eea2fe77a5e436e7c14ddae98184ebc5e32768a59b4e4d7160a6db7b7b9a7bd1",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/convergencia_progresiva.csv",
+            "bytes": 373533,
+            "sha256": "3ab0591d9a9f61b0d6b343013ff233172a0fac45f433e0885a1bf5096a91b3aa",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/estabilidad_condiciones.csv",
+            "bytes": 68697,
+            "sha256": "49151144d414da9725be0df7f592aedb0f34603df7b26bb71613c86002db7dcd",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/intervalos_bootstrap.csv",
+            "bytes": 132494,
+            "sha256": "e6f9a023e4d18e401dc3cccff389315d7945190ecce62875fad43d4038955b75",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/inventario_evidencias.csv",
+            "bytes": 1305,
+            "sha256": "f70861dc7d7f57245040e4895a4cd9a817ab3359f14fd8b1ed0eba77fe2625c7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_bootstrap.csv",
+            "bytes": 1013,
+            "sha256": "59b8a9c7399797680105e0f1927c7033fcf0fd56352d3380b72936217b6ab55d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_contrastes.csv",
+            "bytes": 2132,
+            "sha256": "1380202e7d673312d0c858a5edba2e2b6c7aa2894c2cba2a571b6e73fdcfa607",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_convergencia.csv",
+            "bytes": 3423,
+            "sha256": "a148be20c1ca4c37aec931fef12100c80f78bf52c87f5e7fba4e386d38f68c5e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_convergencia_estadistica.json",
+            "bytes": 41830,
+            "sha256": "caa93d4b23b6c912aa2a5adbadf5ef3122b5d7b5185a8e921d192d8669a949e2",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_estabilidad.csv",
+            "bytes": 668,
+            "sha256": "7e9971e28512a106a3562a0439b8a75cfa45a544307ba72be78f6b39dddb3f10",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/resumen_umbrales.csv",
+            "bytes": 934,
+            "sha256": "83a8277fdd13e68605a3f7162053da95953d93725bfeb880cc37939f0965899e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/sensibilidad_bootstrap.csv",
+            "bytes": 53546,
+            "sha256": "f9f9b3beb32fd90ab0fe3870e28008b46c6084bf001f9f4c7ae2523cfa79eb7f",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/inferential/convergence/sensibilidad_leave_one_out.csv",
+            "bytes": 352507,
+            "sha256": "555d5c279783551832847f012aae2fb957f54fdde42b2fe7196d54ae98e7a4f7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/comparacion_campanas.csv",
+            "bytes": 11860,
+            "sha256": "6835ca0db515d7da16eb0777beda2ab4f50235eb11bef51cdecded1821d8a28a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/comparacion_fronteras.csv",
+            "bytes": 1329,
+            "sha256": "bbae28f3a377a3bdf8554e68f104b677d2040c0b2b3a3bcf6f987acb873cd9ea",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/efectos_relativos.csv",
+            "bytes": 24249,
+            "sha256": "b34cf070f37daac599fa70eb92f735b038f021f9c7c0c16d403b79860cd04d10",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/fronteras_pareto.csv",
+            "bytes": 30529,
+            "sha256": "663a27ec5e6900af8baecaf233e81100410629b2a1ef326f36716125e25d2c1f",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/interacciones_factoriales.csv",
+            "bytes": 85170,
+            "sha256": "995ba2c9cf096a421e011e9df45169deb9edfef441240546b64fe35c628bd97c",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/interacciones_superiores.csv",
+            "bytes": 31452,
+            "sha256": "c54a1b5981d4f8913f8f217527de45cd50432905457e0c615531f9d2bad8fcfb",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/inventario_evidencias.csv",
+            "bytes": 1282,
+            "sha256": "64d32efc6452917b229ac34d263c7992cbf151afd6f9e384b5a636608b2ef8f6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/medias_condiciones.csv",
+            "bytes": 39450,
+            "sha256": "602c8e8abb55ce592634b5e4b4e3ce528c1a2d9bf40d429ca71884e93b4fc965",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/monotonicidad.csv",
+            "bytes": 44514,
+            "sha256": "4b3eabc370cf995c17da3ecc24d490adbf9c32f33eb3e3a340b1bddd00ffb68a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/relaciones_dominancia.csv",
+            "bytes": 34083,
+            "sha256": "a1ff3f33a2b092bd10963c475708cbd0a23bb8010b4f89644e5a78e6402577c2",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/resumen_interacciones.csv",
+            "bytes": 2484,
+            "sha256": "b3852f2de881badce75e3d97728f1512d4260c04caf5406cc3d22daa06082a46",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/resumen_interacciones_pareto.json",
+            "bytes": 31876,
+            "sha256": "a75d7f44417a3b6d77b9532033e8fd60d5989efde5fd21166ea3f4c7263fe64b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/resumen_monotonicidad.csv",
+            "bytes": 1328,
+            "sha256": "f441851f8a968beee896e5bbbb1821d4bb3ec9ad4bb3313f6dfae15b903fdfa1",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/pareto/resumen_pareto.csv",
+            "bytes": 1968,
+            "sha256": "10e94ecf8532a2a6123447866eb55025d4e5b50e95a22295e721df403a464f69",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/auditoria_respaldos.csv",
+            "bytes": 337,
+            "sha256": "ab9eb563f050b669813218191863bf1346195a801d36cf700fef8a69d112fb09",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/comparacion_antes_despues.csv",
+            "bytes": 2119,
+            "sha256": "25cb0aaa60bab073c51837eab48b6859774ecc40dacb265245042241fa7bab97",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/intentos_recuperados.csv",
+            "bytes": 298,
+            "sha256": "6c29e7ee75e69ca9f8daaa6fec4f98ecccc92813a61f44df39b3ec00038b2745",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/inventario_evidencias.csv",
+            "bytes": 1100,
+            "sha256": "91cdb55ed11771981f5348156ce0a2c65fe84dcd99a92ac565c43fe9c3cf445e",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/inventario_fuentes.csv",
+            "bytes": 2956,
+            "sha256": "f583449bf4d9541481b0bd0a0259161abbef3d8b41036bfab2c81f21ac8528a7",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/registro_reanudaciones.csv",
+            "bytes": 505,
+            "sha256": "24e5adaaede25f877136f903a498470b094e93b1a50c2242142cb9084f8cb0a6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/repeticiones_afectadas.csv",
+            "bytes": 29674,
+            "sha256": "4253244a526f606bd950a7d39085e50652a8b639d3f95d81e10a5b32f51ecdab",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/resumen_reanudaciones.json",
+            "bytes": 4912,
+            "sha256": "aaab3069d65f2a481815a46530882093b2bc8d87be05b81349e54fb5ac6c35ac",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/segmentos_cronologicos.csv",
+            "bytes": 502,
+            "sha256": "6ba433ec46a8329acad15392ab5b71ef5f57a492fa80fe027b1a7f51398f7ad8",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/sensibilidad_condiciones.csv",
+            "bytes": 1063,
+            "sha256": "73fe6197bbad4e168a341a2996df7e1a62e4f907bcde089a2a776c9622b2e199",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/sensibilidad_promedios.csv",
+            "bytes": 1900,
+            "sha256": "7b5b1e801cb093aaedd497077bba1fd8f62a58f7d3bbc1f7faff5d9496b4345b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/restarts/sensibilidad_tratamientos.csv",
+            "bytes": 52587,
+            "sha256": "2854fde6e53fdd199cbe9096f6b22eceb021e05c739d2b20f324c1b139fc318b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-original/estabilidad_ejecuciones.csv",
+            "bytes": 161641,
+            "sha256": "1f07ea3dcc24157c5347bc4ba5d0de51c73129f43689f3c09611ac98cbb15b51",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-original/incidencias.json",
+            "bytes": 2,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-original/inventario_trazas.csv",
+            "bytes": 90752,
+            "sha256": "f24615654a5818c5dcd9ff1460eac501bd649bc60d38030335b0714fe3ad86f6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-original/resumen_temporal.json",
+            "bytes": 661,
+            "sha256": "f5b371efceca1f9bbc79660204245f04fd14425e806ff2e4e3a962c98d1b5f40",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-original/segmentos_temporales.csv",
+            "bytes": 502985,
+            "sha256": "101a155f23165cdff8e6897138ce0443084425df1455188fe7399a448ff3333d",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/auditoria_trazas.csv",
+            "bytes": 52301,
+            "sha256": "3ce4902ab836dded55b2978df50c4d2fe29eb075bf944c71ca0cc99867a21bd0",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/cambios_individuales.csv",
+            "bytes": 39000,
+            "sha256": "1df48d66a3e155bf632e56bc2bf2ffcbb81c916c641a522f538d0ffd76e13d19",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/contrastes_temporales.csv",
+            "bytes": 12511,
+            "sha256": "1722c1463bbdcb108a5a92fe011c28e126d932ff9e8785a2210c3b6c8832f09f",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/incidencias.json",
+            "bytes": 2,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/inventario_evidencias.csv",
+            "bytes": 1082,
+            "sha256": "de378ebc532b49eab96ea1865470bea09d12836ad64a0600bb0362c39667b0c0",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/medias_condiciones.csv",
+            "bytes": 25399,
+            "sha256": "054983dcabc9b5f53b31129db0264d0a267cec12d46e55f28d98a7f22c8c6328",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/resumen_individual.csv",
+            "bytes": 637,
+            "sha256": "d2304043c7c4da0d7646d26d9e51b660ac326f3329bf42a205a84add2a5b87e6",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/resumen_sensibilidad.csv",
+            "bytes": 619,
+            "sha256": "b2214f6bfe53c49e2f2f1662da8b89fa6c5f4933b475707088c28b7e6426bb6c",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/resumen_temporal_complementario.json",
+            "bytes": 10672,
+            "sha256": "a36d4365a0209b20149389f153fb567a9c4f26cd68888818574f413718d59b47",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/resumen_tratamientos.csv",
+            "bytes": 1318,
+            "sha256": "956b55adf37b03c64b3e4dec85a9a5948d98db2fd3a4fe9c77db5e593c41b52b",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/sensibilidad_contrastes.csv",
+            "bytes": 11650,
+            "sha256": "430ab11efeae40fe2fbf0d8ef1b4da018f99670dd890d7c738a28d8250e370ae",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/sensitivity/temporal-complementary/ventanas_temporales.csv",
+            "bytes": 67051,
+            "sha256": "29526e021faef437e1e9e99fc0a5a384248b6008779bddf15f4f437a0cbe2499",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/auditoria_fuentes.csv",
+            "bytes": 5340,
+            "sha256": "96f697f424509377108f9a78c5a32cfc5c57ac545a653446cfcd553629ae9863",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/casos_aplicados_s3_vu25.csv",
+            "bytes": 3976,
+            "sha256": "96095df5f55477809862e28faec82659cc96a981959858984aaa24ef498e08ff",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/inventario_evidencias.csv",
+            "bytes": 887,
+            "sha256": "702f48c7ec44f0fe00ef62f4757ae92552b206b4b666cf177ca34f755a6e1d04",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/matriz_decision.csv",
+            "bytes": 71095,
+            "sha256": "d313d91fd9dfd1fd7bbb31b3bbf887a601f1698b7efba3f635cc1c4bcdfee65c",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/prioridades_operativas.csv",
+            "bytes": 9503,
+            "sha256": "0cedd62990fa2b69aa9d85c93eb2bf018110ba9139b1bd6ed749cda4780e4b0c",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/recomendaciones_escenarios.csv",
+            "bytes": 7062,
+            "sha256": "3bfac4025e96aaeed9beb686b51e379d2ff473ed7bc7f055828704250ed0a10a",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/reglas_framework.json",
+            "bytes": 2271,
+            "sha256": "f46d03d575373423ebbd8f6715b02f5bcca2442719dc2b50a25ad116af29201f",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/resumen_decisiones.csv",
+            "bytes": 710,
+            "sha256": "dfb8e6860205287fbe05d3761cce26c3286685adbbfa26d2b7779f150ffac083",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/resumen_framework.json",
+            "bytes": 5690,
+            "sha256": "da6ed721726220e502f3229e57960c0a11fe357b50f3c44a22ab3cdfda3adfb8",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        },
+        {
+            "file": "analysis/decision-framework/sensibilidad_umbrales.csv",
+            "bytes": 11199,
+            "sha256": "2fcd997e50a2653b0b956d05dc184bf5c476a26979996edbfe6d44f225f4f6f8",
+            "integrity_verified": true,
+            "privacy_review": "pending"
+        }
+    ],
+    "publication_authorized": false
+}

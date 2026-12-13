@@ -1,0 +1,19 @@
+{
+  "planificadas": 720,
+  "validadas": 720,
+  "observadas": 0,
+  "segmentos": 4320,
+  "solicitudes": 1627878,
+  "solicitudes_esperadas": 1627878,
+  "ajustes_borde": 0,
+  "dataset_sha256": "094b63797dcc50aca34d9a468f4f1aa0c86de3b8ec6792d1db167188f859056e",
+  "trazas_sha256_registradas": 720,
+  "cambio_mediano_p95_percent": -0.4168840956643549,
+  "cambio_mediano_throughput_percent": 0.0,
+  "cv_mediano_p95_percent": 6.546107951181413,
+  "cv_mediano_throughput_percent": 1.5566950524308336,
+  "ejecuciones_reduccion_p95": 372,
+  "p95_variacion_absoluta_mayor_20": 140,
+  "throughput_variacion_absoluta_mayor_20": 1,
+  "estado": "COMPLETADO"
+}

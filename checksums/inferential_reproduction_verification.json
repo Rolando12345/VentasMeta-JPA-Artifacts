@@ -1,0 +1,157 @@
+{
+    "relative_tolerance": 1e-08,
+    "absolute_tolerance": 1e-06,
+    "files_compared": 16,
+    "files_verified": 16,
+    "files_with_discrepancies": 0,
+    "numeric_values_checked": 46083,
+    "total_differences": 0,
+    "primary_comparison_files_verified": true,
+    "files_not_reproduced": [],
+    "details": [
+        {
+            "campaign": "original",
+            "file": "01_estadistica_descriptiva.csv",
+            "reference_rows": 792,
+            "reproduced_rows": 792,
+            "numeric_values": 11088,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "02_comparaciones_T0.csv",
+            "reference_rows": 594,
+            "reproduced_rows": 594,
+            "numeric_values": 10098,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "03_comparaciones_P95.csv",
+            "reference_rows": 54,
+            "reproduced_rows": 54,
+            "numeric_values": 918,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "04_estabilidad_temporal.csv",
+            "reference_rows": 288,
+            "reproduced_rows": 288,
+            "numeric_values": 2592,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "05_convergencia_repeticiones.csv",
+            "reference_rows": 576,
+            "reproduced_rows": 576,
+            "numeric_values": 3456,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "06_interacciones_descriptivas.csv",
+            "reference_rows": 63,
+            "reproduced_rows": 63,
+            "numeric_values": 252,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "07_escalabilidad.csv",
+            "reference_rows": 72,
+            "reproduced_rows": 72,
+            "numeric_values": 576,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "08_resultados_negativos.csv",
+            "reference_rows": 281,
+            "reproduced_rows": 281,
+            "numeric_values": 4777,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "09_balance_resultados.csv",
+            "reference_rows": 66,
+            "reproduced_rows": 66,
+            "numeric_values": 528,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "10_ranking_descriptivo.csv",
+            "reference_rows": 792,
+            "reproduced_rows": 792,
+            "numeric_values": 2376,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "11_recursos_computacionales.csv",
+            "reference_rows": 72,
+            "reproduced_rows": 72,
+            "numeric_values": 576,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "12_cronologia_experimental.csv",
+            "reference_rows": 720,
+            "reproduced_rows": 720,
+            "numeric_values": 6480,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "original",
+            "file": "13_mayores_intervalos_temporales.csv",
+            "reference_rows": 30,
+            "reproduced_rows": 30,
+            "numeric_values": 270,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "complementary",
+            "file": "comparaciones_pareadas.csv",
+            "reference_rows": 120,
+            "reproduced_rows": 120,
+            "numeric_values": 1200,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "complementary",
+            "file": "descriptivos.csv",
+            "reference_rows": 32,
+            "reproduced_rows": 32,
+            "numeric_values": 832,
+            "differences": 0,
+            "status": "VERIFIED"
+        },
+        {
+            "campaign": "complementary",
+            "file": "escalabilidad.csv",
+            "reference_rows": 16,
+            "reproduced_rows": 16,
+            "numeric_values": 64,
+            "differences": 0,
+            "status": "VERIFIED"
+        }
+    ]
+}

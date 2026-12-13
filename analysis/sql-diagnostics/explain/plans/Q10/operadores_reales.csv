@@ -1,0 +1,5 @@
+﻿operador,actual_first_ms,actual_last_ms,actual_rows_per_loop,loops
+-> Nested loop inner join  (cost=79.5 rows=4.74) (actual time=0.0863..0.973 rows=90 loops=1),0.0863,0.973,90.0,1.0
+"-> Index range scan on pv1_0 using FKssaaq1yqijvn9q87l4y6xdcoi over (venta_id = 368157) OR (venta_id = 368297) OR (28 more), with index condition: (pv1_0.venta_id in (370631,368903,369039,370382,369995,370762,369110,368157,370399,370591,370142,369822,370841,370905,370968,369701,369383,368416,369709,369577,368297,368873,368936,369205,369396,370102,370736,369776,369136,370047))  (cost=48 rows=90) (actual time=0.0705..0.725 rows=90 loops=1)",0.0705,0.725,90.0,1.0
+-> Filter: (v1_0.empresa_id = 162)  (cost=0.25 rows=0.0526) (actual time=0.00223..0.00241 rows=1 loops=90),0.00223,0.00241,1.0,90.0
+-> Single-row index lookup on v1_0 using PRIMARY (id=pv1_0.venta_id)  (cost=0.25 rows=1) (actual time=0.00194..0.00198 rows=1 loops=90),0.00194,0.00198,1.0,90.0

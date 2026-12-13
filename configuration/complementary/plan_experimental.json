@@ -1,0 +1,1616 @@
+{
+  "semilla_orden": 20261130,
+  "semilla_datos": 20261112,
+  "warmup": 60,
+  "measurement": 60,
+  "cooldown": 60,
+  "pausa": 30,
+  "jars_sha256": {
+    "C0": "0a755fd7c60f5c1d03e75763578917413e5220d7a184aa35ca1e46934a15c2d0",
+    "C1": "8213e60d28b0d12571817d62e88250739cdfaf2c363591055f9690e265f2e477",
+    "C2": "c2426185ae78fdb1d826d022afb3533edc04721c49f9d92afb825a09f3c0f85b",
+    "C3": "d45a707803b4360c91bf532c04608e81eebbfd8b7f268dd8bebb90bf5f7c79b2"
+  },
+  "plan": [
+    {
+      "orden": 1,
+      "bloque": 1,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C2_O1_S3_VU1_R01"
+    },
+    {
+      "orden": 2,
+      "bloque": 1,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C2_O1_S3_VU25_R01"
+    },
+    {
+      "orden": 3,
+      "bloque": 1,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C0_O2_S3_VU25_R01"
+    },
+    {
+      "orden": 4,
+      "bloque": 1,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C1_O2_S3_VU1_R01"
+    },
+    {
+      "orden": 5,
+      "bloque": 1,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C1_O2_S3_VU25_R01"
+    },
+    {
+      "orden": 6,
+      "bloque": 1,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C2_O2_S3_VU25_R01"
+    },
+    {
+      "orden": 7,
+      "bloque": 1,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C3_O1_S3_VU25_R01"
+    },
+    {
+      "orden": 8,
+      "bloque": 1,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C0_O1_S3_VU1_R01"
+    },
+    {
+      "orden": 9,
+      "bloque": 1,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C3_O1_S3_VU1_R01"
+    },
+    {
+      "orden": 10,
+      "bloque": 1,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C0_O2_S3_VU1_R01"
+    },
+    {
+      "orden": 11,
+      "bloque": 1,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C2_O2_S3_VU1_R01"
+    },
+    {
+      "orden": 12,
+      "bloque": 1,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C3_O2_S3_VU25_R01"
+    },
+    {
+      "orden": 13,
+      "bloque": 1,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C1_O1_S3_VU1_R01"
+    },
+    {
+      "orden": 14,
+      "bloque": 1,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C3_O2_S3_VU1_R01"
+    },
+    {
+      "orden": 15,
+      "bloque": 1,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C1_O1_S3_VU25_R01"
+    },
+    {
+      "orden": 16,
+      "bloque": 1,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C0_O1_S3_VU25_R01"
+    },
+    {
+      "orden": 17,
+      "bloque": 2,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C1_O1_S1_VU25_R01"
+    },
+    {
+      "orden": 18,
+      "bloque": 2,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C1_O1_S1_VU1_R01"
+    },
+    {
+      "orden": 19,
+      "bloque": 2,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C2_O2_S1_VU25_R01"
+    },
+    {
+      "orden": 20,
+      "bloque": 2,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C1_O2_S1_VU1_R01"
+    },
+    {
+      "orden": 21,
+      "bloque": 2,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C0_O2_S1_VU1_R01"
+    },
+    {
+      "orden": 22,
+      "bloque": 2,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C0_O2_S1_VU25_R01"
+    },
+    {
+      "orden": 23,
+      "bloque": 2,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C1_O2_S1_VU25_R01"
+    },
+    {
+      "orden": 24,
+      "bloque": 2,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C3_O2_S1_VU1_R01"
+    },
+    {
+      "orden": 25,
+      "bloque": 2,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C0_O1_S1_VU1_R01"
+    },
+    {
+      "orden": 26,
+      "bloque": 2,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C2_O2_S1_VU1_R01"
+    },
+    {
+      "orden": 27,
+      "bloque": 2,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C3_O1_S1_VU25_R01"
+    },
+    {
+      "orden": 28,
+      "bloque": 2,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C3_O2_S1_VU25_R01"
+    },
+    {
+      "orden": 29,
+      "bloque": 2,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C2_O1_S1_VU25_R01"
+    },
+    {
+      "orden": 30,
+      "bloque": 2,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C3_O1_S1_VU1_R01"
+    },
+    {
+      "orden": 31,
+      "bloque": 2,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 1,
+      "nombre": "C0_O1_S1_VU25_R01"
+    },
+    {
+      "orden": 32,
+      "bloque": 2,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 1,
+      "nombre": "C2_O1_S1_VU1_R01"
+    },
+    {
+      "orden": 33,
+      "bloque": 3,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C3_O2_S1_VU25_R02"
+    },
+    {
+      "orden": 34,
+      "bloque": 3,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C3_O2_S1_VU1_R02"
+    },
+    {
+      "orden": 35,
+      "bloque": 3,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C3_O1_S1_VU25_R02"
+    },
+    {
+      "orden": 36,
+      "bloque": 3,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C0_O2_S1_VU1_R02"
+    },
+    {
+      "orden": 37,
+      "bloque": 3,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C0_O1_S1_VU1_R02"
+    },
+    {
+      "orden": 38,
+      "bloque": 3,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C2_O2_S1_VU25_R02"
+    },
+    {
+      "orden": 39,
+      "bloque": 3,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C1_O2_S1_VU25_R02"
+    },
+    {
+      "orden": 40,
+      "bloque": 3,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C2_O1_S1_VU1_R02"
+    },
+    {
+      "orden": 41,
+      "bloque": 3,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C2_O2_S1_VU1_R02"
+    },
+    {
+      "orden": 42,
+      "bloque": 3,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C2_O1_S1_VU25_R02"
+    },
+    {
+      "orden": 43,
+      "bloque": 3,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C1_O1_S1_VU1_R02"
+    },
+    {
+      "orden": 44,
+      "bloque": 3,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C0_O1_S1_VU25_R02"
+    },
+    {
+      "orden": 45,
+      "bloque": 3,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C3_O1_S1_VU1_R02"
+    },
+    {
+      "orden": 46,
+      "bloque": 3,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C1_O1_S1_VU25_R02"
+    },
+    {
+      "orden": 47,
+      "bloque": 3,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C0_O2_S1_VU25_R02"
+    },
+    {
+      "orden": 48,
+      "bloque": 3,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C1_O2_S1_VU1_R02"
+    },
+    {
+      "orden": 49,
+      "bloque": 4,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C1_O2_S3_VU1_R02"
+    },
+    {
+      "orden": 50,
+      "bloque": 4,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C2_O2_S3_VU1_R02"
+    },
+    {
+      "orden": 51,
+      "bloque": 4,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C0_O2_S3_VU1_R02"
+    },
+    {
+      "orden": 52,
+      "bloque": 4,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C3_O2_S3_VU1_R02"
+    },
+    {
+      "orden": 53,
+      "bloque": 4,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C0_O1_S3_VU25_R02"
+    },
+    {
+      "orden": 54,
+      "bloque": 4,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C3_O1_S3_VU1_R02"
+    },
+    {
+      "orden": 55,
+      "bloque": 4,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C2_O1_S3_VU25_R02"
+    },
+    {
+      "orden": 56,
+      "bloque": 4,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C0_O2_S3_VU25_R02"
+    },
+    {
+      "orden": 57,
+      "bloque": 4,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C1_O2_S3_VU25_R02"
+    },
+    {
+      "orden": 58,
+      "bloque": 4,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C2_O1_S3_VU1_R02"
+    },
+    {
+      "orden": 59,
+      "bloque": 4,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C3_O1_S3_VU25_R02"
+    },
+    {
+      "orden": 60,
+      "bloque": 4,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C1_O1_S3_VU25_R02"
+    },
+    {
+      "orden": 61,
+      "bloque": 4,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C2_O2_S3_VU25_R02"
+    },
+    {
+      "orden": 62,
+      "bloque": 4,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C0_O1_S3_VU1_R02"
+    },
+    {
+      "orden": 63,
+      "bloque": 4,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 2,
+      "nombre": "C3_O2_S3_VU25_R02"
+    },
+    {
+      "orden": 64,
+      "bloque": 4,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 2,
+      "nombre": "C1_O1_S3_VU1_R02"
+    },
+    {
+      "orden": 65,
+      "bloque": 5,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C2_O1_S3_VU25_R03"
+    },
+    {
+      "orden": 66,
+      "bloque": 5,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C3_O1_S3_VU1_R03"
+    },
+    {
+      "orden": 67,
+      "bloque": 5,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C1_O1_S3_VU25_R03"
+    },
+    {
+      "orden": 68,
+      "bloque": 5,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C3_O2_S3_VU1_R03"
+    },
+    {
+      "orden": 69,
+      "bloque": 5,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C1_O1_S3_VU1_R03"
+    },
+    {
+      "orden": 70,
+      "bloque": 5,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C2_O2_S3_VU1_R03"
+    },
+    {
+      "orden": 71,
+      "bloque": 5,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C2_O1_S3_VU1_R03"
+    },
+    {
+      "orden": 72,
+      "bloque": 5,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C0_O2_S3_VU1_R03"
+    },
+    {
+      "orden": 73,
+      "bloque": 5,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C1_O2_S3_VU25_R03"
+    },
+    {
+      "orden": 74,
+      "bloque": 5,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C1_O2_S3_VU1_R03"
+    },
+    {
+      "orden": 75,
+      "bloque": 5,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C3_O2_S3_VU25_R03"
+    },
+    {
+      "orden": 76,
+      "bloque": 5,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C2_O2_S3_VU25_R03"
+    },
+    {
+      "orden": 77,
+      "bloque": 5,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C0_O1_S3_VU1_R03"
+    },
+    {
+      "orden": 78,
+      "bloque": 5,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C0_O1_S3_VU25_R03"
+    },
+    {
+      "orden": 79,
+      "bloque": 5,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C0_O2_S3_VU25_R03"
+    },
+    {
+      "orden": 80,
+      "bloque": 5,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C3_O1_S3_VU25_R03"
+    },
+    {
+      "orden": 81,
+      "bloque": 6,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C3_O2_S1_VU1_R03"
+    },
+    {
+      "orden": 82,
+      "bloque": 6,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C3_O1_S1_VU25_R03"
+    },
+    {
+      "orden": 83,
+      "bloque": 6,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C1_O1_S1_VU25_R03"
+    },
+    {
+      "orden": 84,
+      "bloque": 6,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C2_O1_S1_VU25_R03"
+    },
+    {
+      "orden": 85,
+      "bloque": 6,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C1_O2_S1_VU1_R03"
+    },
+    {
+      "orden": 86,
+      "bloque": 6,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C0_O1_S1_VU25_R03"
+    },
+    {
+      "orden": 87,
+      "bloque": 6,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C1_O2_S1_VU25_R03"
+    },
+    {
+      "orden": 88,
+      "bloque": 6,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C2_O2_S1_VU1_R03"
+    },
+    {
+      "orden": 89,
+      "bloque": 6,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C2_O2_S1_VU25_R03"
+    },
+    {
+      "orden": 90,
+      "bloque": 6,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C0_O1_S1_VU1_R03"
+    },
+    {
+      "orden": 91,
+      "bloque": 6,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C3_O2_S1_VU25_R03"
+    },
+    {
+      "orden": 92,
+      "bloque": 6,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 3,
+      "nombre": "C0_O2_S1_VU25_R03"
+    },
+    {
+      "orden": 93,
+      "bloque": 6,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C3_O1_S1_VU1_R03"
+    },
+    {
+      "orden": 94,
+      "bloque": 6,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C1_O1_S1_VU1_R03"
+    },
+    {
+      "orden": 95,
+      "bloque": 6,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C2_O1_S1_VU1_R03"
+    },
+    {
+      "orden": 96,
+      "bloque": 6,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 3,
+      "nombre": "C0_O2_S1_VU1_R03"
+    },
+    {
+      "orden": 97,
+      "bloque": 7,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C3_O1_S1_VU25_R04"
+    },
+    {
+      "orden": 98,
+      "bloque": 7,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C3_O2_S1_VU25_R04"
+    },
+    {
+      "orden": 99,
+      "bloque": 7,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C0_O1_S1_VU25_R04"
+    },
+    {
+      "orden": 100,
+      "bloque": 7,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C2_O1_S1_VU1_R04"
+    },
+    {
+      "orden": 101,
+      "bloque": 7,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C0_O2_S1_VU1_R04"
+    },
+    {
+      "orden": 102,
+      "bloque": 7,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C1_O1_S1_VU25_R04"
+    },
+    {
+      "orden": 103,
+      "bloque": 7,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C3_O1_S1_VU1_R04"
+    },
+    {
+      "orden": 104,
+      "bloque": 7,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C2_O1_S1_VU25_R04"
+    },
+    {
+      "orden": 105,
+      "bloque": 7,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C2_O2_S1_VU1_R04"
+    },
+    {
+      "orden": 106,
+      "bloque": 7,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C3_O2_S1_VU1_R04"
+    },
+    {
+      "orden": 107,
+      "bloque": 7,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C1_O2_S1_VU1_R04"
+    },
+    {
+      "orden": 108,
+      "bloque": 7,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C1_O2_S1_VU25_R04"
+    },
+    {
+      "orden": 109,
+      "bloque": 7,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C0_O2_S1_VU25_R04"
+    },
+    {
+      "orden": 110,
+      "bloque": 7,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C1_O1_S1_VU1_R04"
+    },
+    {
+      "orden": 111,
+      "bloque": 7,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C2_O2_S1_VU25_R04"
+    },
+    {
+      "orden": 112,
+      "bloque": 7,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C0_O1_S1_VU1_R04"
+    },
+    {
+      "orden": 113,
+      "bloque": 8,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C1_O1_S3_VU25_R04"
+    },
+    {
+      "orden": 114,
+      "bloque": 8,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C1_O2_S3_VU25_R04"
+    },
+    {
+      "orden": 115,
+      "bloque": 8,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C0_O1_S3_VU25_R04"
+    },
+    {
+      "orden": 116,
+      "bloque": 8,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C0_O1_S3_VU1_R04"
+    },
+    {
+      "orden": 117,
+      "bloque": 8,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C3_O1_S3_VU25_R04"
+    },
+    {
+      "orden": 118,
+      "bloque": 8,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C0_O2_S3_VU25_R04"
+    },
+    {
+      "orden": 119,
+      "bloque": 8,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C0_O2_S3_VU1_R04"
+    },
+    {
+      "orden": 120,
+      "bloque": 8,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C2_O1_S3_VU25_R04"
+    },
+    {
+      "orden": 121,
+      "bloque": 8,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C3_O2_S3_VU1_R04"
+    },
+    {
+      "orden": 122,
+      "bloque": 8,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C2_O2_S3_VU25_R04"
+    },
+    {
+      "orden": 123,
+      "bloque": 8,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C3_O1_S3_VU1_R04"
+    },
+    {
+      "orden": 124,
+      "bloque": 8,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C1_O2_S3_VU1_R04"
+    },
+    {
+      "orden": 125,
+      "bloque": 8,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C2_O2_S3_VU1_R04"
+    },
+    {
+      "orden": 126,
+      "bloque": 8,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C1_O1_S3_VU1_R04"
+    },
+    {
+      "orden": 127,
+      "bloque": 8,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 4,
+      "nombre": "C2_O1_S3_VU1_R04"
+    },
+    {
+      "orden": 128,
+      "bloque": 8,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 4,
+      "nombre": "C3_O2_S3_VU25_R04"
+    },
+    {
+      "orden": 129,
+      "bloque": 9,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C0_O1_S3_VU1_R05"
+    },
+    {
+      "orden": 130,
+      "bloque": 9,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C1_O2_S3_VU1_R05"
+    },
+    {
+      "orden": 131,
+      "bloque": 9,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C0_O2_S3_VU25_R05"
+    },
+    {
+      "orden": 132,
+      "bloque": 9,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C2_O2_S3_VU25_R05"
+    },
+    {
+      "orden": 133,
+      "bloque": 9,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C0_O2_S3_VU1_R05"
+    },
+    {
+      "orden": 134,
+      "bloque": 9,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C3_O2_S3_VU25_R05"
+    },
+    {
+      "orden": 135,
+      "bloque": 9,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C1_O1_S3_VU1_R05"
+    },
+    {
+      "orden": 136,
+      "bloque": 9,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C2_O2_S3_VU1_R05"
+    },
+    {
+      "orden": 137,
+      "bloque": 9,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C3_O1_S3_VU25_R05"
+    },
+    {
+      "orden": 138,
+      "bloque": 9,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C0_O1_S3_VU25_R05"
+    },
+    {
+      "orden": 139,
+      "bloque": 9,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C1_O1_S3_VU25_R05"
+    },
+    {
+      "orden": 140,
+      "bloque": 9,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C3_O2_S3_VU1_R05"
+    },
+    {
+      "orden": 141,
+      "bloque": 9,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C2_O1_S3_VU1_R05"
+    },
+    {
+      "orden": 142,
+      "bloque": 9,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C1_O2_S3_VU25_R05"
+    },
+    {
+      "orden": 143,
+      "bloque": 9,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C3_O1_S3_VU1_R05"
+    },
+    {
+      "orden": 144,
+      "bloque": 9,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S3",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C2_O1_S3_VU25_R05"
+    },
+    {
+      "orden": 145,
+      "bloque": 10,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C0_O2_S1_VU25_R05"
+    },
+    {
+      "orden": 146,
+      "bloque": 10,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C2_O2_S1_VU1_R05"
+    },
+    {
+      "orden": 147,
+      "bloque": 10,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C3_O1_S1_VU1_R05"
+    },
+    {
+      "orden": 148,
+      "bloque": 10,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C0_O1_S1_VU25_R05"
+    },
+    {
+      "orden": 149,
+      "bloque": 10,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C3_O2_S1_VU1_R05"
+    },
+    {
+      "orden": 150,
+      "bloque": 10,
+      "variante": "C3",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C3_O2_S1_VU25_R05"
+    },
+    {
+      "orden": 151,
+      "bloque": 10,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C1_O2_S1_VU25_R05"
+    },
+    {
+      "orden": 152,
+      "bloque": 10,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C2_O1_S1_VU25_R05"
+    },
+    {
+      "orden": 153,
+      "bloque": 10,
+      "variante": "C0",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C0_O2_S1_VU1_R05"
+    },
+    {
+      "orden": 154,
+      "bloque": 10,
+      "variante": "C3",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C3_O1_S1_VU25_R05"
+    },
+    {
+      "orden": 155,
+      "bloque": 10,
+      "variante": "C2",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C2_O1_S1_VU1_R05"
+    },
+    {
+      "orden": 156,
+      "bloque": 10,
+      "variante": "C2",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C2_O2_S1_VU25_R05"
+    },
+    {
+      "orden": 157,
+      "bloque": 10,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 25,
+      "repeticion": 5,
+      "nombre": "C1_O1_S1_VU25_R05"
+    },
+    {
+      "orden": 158,
+      "bloque": 10,
+      "variante": "C1",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C1_O1_S1_VU1_R05"
+    },
+    {
+      "orden": 159,
+      "bloque": 10,
+      "variante": "C0",
+      "operacion": "O1",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C0_O1_S1_VU1_R05"
+    },
+    {
+      "orden": 160,
+      "bloque": 10,
+      "variante": "C1",
+      "operacion": "O2",
+      "escala": "S1",
+      "vus": 1,
+      "repeticion": 5,
+      "nombre": "C1_O2_S1_VU1_R05"
+    }
+  ]
+}

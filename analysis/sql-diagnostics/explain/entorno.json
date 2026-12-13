@@ -1,0 +1,9 @@
+{
+  "mysql_version": "8.4.7",
+  "database": "ventasmeta_complementario",
+  "escala": "S3",
+  "usuario_mysql": "ventasmeta_comp",
+  "fecha": "2026-12-01T15:46:21.982208",
+  "spring_boot_activo": false,
+  "campana_rendimiento": false
+}

@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+secrets/
+credentials/
+
+# Proprietary application artifacts
+*.java
+*.class
+*.jar
+*.war
+target/
+
+# Database dumps
+*.sql
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw experimental evidence
+*.log
+*.jsonl
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+external-evidence/
+
+# Generated reproduction outputs
+analysis/inferential/reproduced/
+analysis/descriptive/reproduced_*.csv
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+~$*
