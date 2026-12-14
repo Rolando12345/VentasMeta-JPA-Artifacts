@@ -129,6 +129,8 @@ VentasMeta-JPA-Replication-Package/
 |-- evidence/
 |-- figures/
 |   |-- final/
+|   |-- vector/
+|   |-- tiff/
 |   |-- scripts/
 |   |-- data/
 |-- results/
@@ -282,15 +284,25 @@ These results establish computational equivalence for the verified outputs withi
 
 ## Figures
 
-The repository contains the 16 final figures associated with the manuscript.
+The repository contains the 16 figures associated with the manuscript, distributed in five formats:
 
-```text
-figures/final/
+- PNG: figures/final/ (800 DPI).
+- SVG, PDF, and EPS: figures/vector/.
+- TIFF: figures/tiff/ (800 DPI).
+
+To regenerate all figures from the repository root, run:
+
+```bash
+python figures/scripts/build_v35.py
 ```
 
-Selected figure-generation scripts and supporting datasets are also provided.
+The figure-generation script uses repository-relative paths and does not require the VentasMeta application or the manuscript document.
 
-The final figures are retained as reference artifacts. Complete independent regeneration of every figure has not been established.
+Successful regeneration of all 16 figures was verified on Windows. All 16 SVG files were checked for embedded raster images, with none detected.
+
+Graphical regeneration does not establish independent experimental replication or pixel-identical rendering across platforms.
+
+Additional instructions are available in figures/REGENERATION.md.
 
 ## SQL Diagnostics
 

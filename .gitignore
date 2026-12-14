@@ -60,3 +60,6 @@ desktop.ini
 *.bak
 *.swp
 ~$*
+
+# Locally regenerated figures
+/figures/generated/
